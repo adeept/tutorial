@@ -1,0 +1,19 @@
+.. _products:
+
+################################################################
+By Series
+################################################################
+
+Adeept products are grouped by the controller family they build on.
+Every product links to its own tutorial project, published at
+``/projects/<sku>/`` on this site.
+
+Raspberry Pi Series
+================================================================
+
+.. include:: raspberry-pi.rst
+
+Arduino Series
+================================================================
+
+.. include:: arduino.rst

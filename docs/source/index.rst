@@ -1,22 +1,54 @@
-Welcome to Lumache's documentation!
-===================================
+################################################################
+Adeept Documentation
+################################################################
 
-**Lumache** (/lu'make/) is a Python library for cooks and food lovers
-that creates recipes mixing random ingredients.
-It pulls data from the `Open Food Facts database <https://world.openfoodfacts.org/>`_
-and offers a *simple* and *intuitive* API.Lumache hosts its documentation on Read the Docs.
+This is the product documentation site for Adeept.
 
-Check out the :doc:`usage` section for further information, including
-how to :ref:`installation` the project.2222
+Welcome
+***********
 
-.. note::
+Thank you for choosing Adeept products!
 
-   This project is under active development.
+Get Product Tutorial
+****************************************************************
 
-Contents
---------
+Click on the link below to obtain your product tutorial.
+
+:ref:`Select by SKU (the ADR / ADA No. on the product box) <products_by_sku>`
+
+:ref:`Browse by Series <products>`
+
+.. tip::
+   * :red:`Product quality issues`
+   * :red:`Technical support`
+   * :red:`Any other questions / supports`
+
+   | Please contact us via: support@adeept.com
+   | We are responsible for our products.
+
+.. tip::
+   * :red:`製品品質の問題`
+   * :red:`テクニカルサポート`
+   * :red:`その他の質問 / サポート`
+
+   | お問い合わせは support@adeept.com までお願いします。
+   | 当社は自社製品に対して責任を負います。
 
 .. toctree::
+   :maxdepth: 1
+   :titlesonly:
+   :hidden:
+   :caption: Products
 
-   usage
-   api
+   products/by_sku
+   products/products
+
+.. toctree::
+   :maxdepth: 2
+   :titlesonly:
+   :caption: About Adeept
+
+   about-adeept/tutorial
+   about-adeept/support
+   about-adeept/contact
+   about-adeept/about

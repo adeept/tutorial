@@ -1,2 +1,6 @@
-sphinx==9.2.0
-sphinx-rtd-theme==3.1.0
+# Read the Docs build dependencies — keep in sync with .readthedocs.yaml
+sphinx>=8.1,<10
+sphinx-rtd-theme>=3.0,<4
+
+# Optional: page analytics. Uncomment here and in docs/source/conf.py.
+# sphinxcontrib-googleanalytics>=0.4

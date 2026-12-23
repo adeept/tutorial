@@ -1,5 +1,9 @@
 version: "2"
 
+formats:
+    - epub
+    - htmlzip
+
 build:
   os: "ubuntu-26.04"
   tools:
