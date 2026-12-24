@@ -13,13 +13,13 @@
        CONFIG — edit these, nothing else needs touching
        ---------------------------------------------------------------------- */
     var CONFIG = {
-        siteUrl: 'https://tutorial.adeept.com/en/latest/',
+        siteUrl: 'https://docs.adeept.com/en/latest/',
         supportEmail: 'support@adeept.com',
         copyrightHolder: 'Adeept',
         copyrightStartYear: 2015,
 
         nav: [
-            { label: 'Home', href: 'https://tutorial.adeept.com/en/latest/' },
+            { label: 'Home', href: 'https://docs.adeept.com/en/latest/' },
             {
                 label: 'Store', href: '#', items: [
                     { label: 'Official Store', href: 'https://www.adeept.com/' },
@@ -27,14 +27,14 @@
                     { label: 'AliExpress', href: 'https://www.adeept.com/' }
                 ]
             },
-            { label: 'Tutorial', href: 'https://tutorial.adeept.com/en/latest/about-adeept/tutorial.html' },
-            { label: 'Support', href: 'https://tutorial.adeept.com/en/latest/about-adeept/support.html' },
-            { label: 'Contact', href: 'https://tutorial.adeept.com/en/latest/about-adeept/contact.html' },
-            { label: 'About', href: 'https://tutorial.adeept.com/en/latest/about-adeept/about.html' }
+            { label: 'Tutorial', href: 'https://docs.adeept.com/en/latest/about-adeept/tutorial.html' },
+            { label: 'Support', href: 'https://docs.adeept.com/en/latest/about-adeept/support.html' },
+            { label: 'Contact', href: 'https://docs.adeept.com/en/latest/about-adeept/contact.html' },
+            { label: 'About', href: 'https://docs.adeept.com/en/latest/about-adeept/about.html' }
         ],
 
         controls: [
-            { href: 'https://tutorial.adeept.com/en/latest/about-adeept/tutorial.html', icon: 'fa-download', tooltip: 'Download materials' },
+            { href: 'https://docs.adeept.com/en/latest/about-adeept/tutorial.html', icon: 'fa-download', tooltip: 'Download materials' },
             { href: 'https://www.adeept.com/', icon: 'fa-globe', tooltip: 'Adeept website' },
             { href: 'mailto:support@adeept.com', icon: 'fa-envelope', tooltip: 'Technical support' },
             { href: 'https://www.youtube.com/@Adeept', icon: 'fa-youtube-play', tooltip: 'YouTube' }

@@ -23,7 +23,7 @@ version = 'v1.0.0'
 # "go to the product tutorial" link on this site is built from them, and each
 # product tutorial is its own Read the Docs project: /projects/<sku>/en/latest/
 
-DOCS_SITE_URL = 'https://tutorial.adeept.com/en/latest/'
+DOCS_SITE_URL = 'https://https://docs.adeept.com/en/latest/'
 PROJECTS_URL = DOCS_SITE_URL + 'projects/%s/en/latest/'
 
 # -- General configuration ---------------------------------------------------
@@ -129,7 +129,7 @@ extlinks = {
 html_baseurl = os.environ.get("READTHEDOCS_CANONICAL_URL", "/")
 
 intersphinx_mapping = {
-    # "adr019": ("https://tutorial.adeept.com/projects/adr019/en/latest/", None),
+    # "adr019": ("https://docs.adeept.com/projects/adr019/en/latest/", None),
 }
 intersphinx_disabled_reftypes = ["*"]
 
