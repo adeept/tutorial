@@ -15,7 +15,7 @@
     var CONFIG = {
         siteUrl: 'https://docs.adeept.com/en/latest/',
         supportEmail: 'support@adeept.com',
-        copyrightHolder: 'Adeept',
+        copyrightHolder: 'Adeept.com All Rights Reserved',
         copyrightStartYear: 2014,
 
         nav: [
