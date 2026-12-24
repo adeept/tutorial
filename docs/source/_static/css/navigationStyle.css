@@ -162,6 +162,15 @@ nav.wy-nav-top {
     display: none !important;
 }
 
+/* ---- sidebar: Tutorial section (one entry per SKU) ----------------------
+ * Rendered by custom.js into .wy-menu-vertical, above the About caption, so it
+ * inherits the theme's caption/link styling. Only the SKU needs emphasis.
+ */
+.wy-menu-vertical .ad-side-tutorial .ad-sku {
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+}
+
 /* ---- language switcher ---------------------------------------------------
  * Last item in the bar, width driven by its label instead of an equal share.
  * The menu itself reuses .dropDownContent, so it inherits the hover behaviour.

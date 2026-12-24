@@ -38,10 +38,12 @@ python docs/build_all.py -l zh_CN ru
 python docs/serve.py            # build + preview on http://127.0.0.1:8000/
 ```
 
-`docs/serve.py` points the language switcher at localhost, so the menu can be
-clicked through. A deployed build puts each locale under `/<lang>/` — the
-switcher target is `LANGUAGE_SWITCH_URL` in `docs/source/conf.py`
-(`https://docs.adeept.com/{lang}/latest/{page}` by default).
+The switcher is path-based: it swaps the language segment of the current URL
+(`/zh_CN/products/x.html` → `/de/products/x.html`) and keeps the page, so it
+works on localhost, over `file://` and under any `/<lang>/…` deployment. Keep
+the locale directories side by side in one site root. `LANGUAGE_SWITCH_URL` in
+`docs/source/conf.py` is only the fallback for hosts where the URL has no
+language segment (for example one project per language).
 
 Adding a language: append it to `LANGUAGES` in `conf.py`, add a `STRINGS.<code>`
 table in `_static/js/custom.js`, run `make translations`, then build. Full
@@ -68,9 +70,10 @@ docs/
       support.rst        # what to send us, what we cover
       contact.rst        # mailboxes and response time
       about.rst          # what this site is and how it is built
+      app.rst            # mobile app download links / QR codes (app_download)
     _static/
       css/               # color-roles.css, custom.css, navigationStyle.css
-      js/custom.js       # top nav + language menu, footer, copy, zoom, notice
+      js/custom.js       # nav + language menu, sidebar tutorial list, footer, copy, zoom
       style/             # extra inline roles pulled in by rst_prolog
       images/            # logo, favicon, cart icon, placeholders
       products/<series>/ # product photos, one file per SKU
@@ -109,10 +112,15 @@ Brand colours live in `docs/source/_static/css/custom.css` under `:root`
 
 ## Configuration to review before publishing
 
-- `conf.py` → `DOCS_SITE_URL` (all cross-project links come from it)
+- `conf.py` → `DOCS_SITE_ROOT` (all cross-project and tutorial links come from it)
 - `conf.py` → `copyright`, `author`
+- `conf.py` → `TUTORIALS` (`(SKU, short label)` pairs under the sidebar
+  "Tutorial" heading, rendered as `SKU-label` so each line stays one row; keep
+  in sync with `products/by_sku.rst`)
 - `conf.py` → `LANGUAGES`, `LANGUAGE_SWITCH_URL` (languages offered + where the
   switcher sends people)
 - `_static/js/custom.js` → `STRINGS` (UI text per locale) and the `CONFIG`
   block: nav items, store links, YouTube handle
 - `about-adeept/tutorial.rst` → every `REPLACE_...` download URL
+- `about-adeept/app.rst` → `REPLACE_ANDROID_PACKAGE`, `REPLACE_APPLE_APP_ID` and
+  the two QR placeholders (page is live, store entries still to be filled in)

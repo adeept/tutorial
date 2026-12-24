@@ -48,7 +48,7 @@ Click on the link below to obtain your product tutorial.
    :titlesonly:
    :caption: About Adeept
 
-   about-adeept/tutorial
    about-adeept/support
    about-adeept/contact
    about-adeept/about
+   about-adeept/app

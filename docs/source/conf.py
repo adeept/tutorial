@@ -24,8 +24,22 @@ version = 'v1.0.0'
 # "go to the product tutorial" link on this site is built from them, and each
 # product tutorial is its own Read the Docs project: /projects/<sku>/en/latest/
 
-DOCS_SITE_URL = 'https://docs.adeept.com/en/latest/'
-PROJECTS_URL = DOCS_SITE_URL + 'projects/%s/en/latest/'
+DOCS_SITE_ROOT = 'https://docs.adeept.com/'
+DOCS_SITE_URL = DOCS_SITE_ROOT + 'en/latest/'
+# /projects/<sku>/en/latest/ — built from the site root, not from DOCS_SITE_URL,
+# which already contains en/latest/.
+PROJECTS_URL = DOCS_SITE_ROOT + 'projects/%s/en/latest/'
+
+# Sidebar "Tutorial" entries: (SKU, short label). The label stays one word so
+# every menu line fits on one row — the SKU is what customers read on the box.
+# Each entry is a separate documentation project under PROJECTS_URL; keep the
+# list in sync with products/by_sku.rst.
+TUTORIALS = [
+    ('ADR015', 'Metal'),
+    ('ADR019', 'PiCar'),
+    ('ADA010', 'Mega'),
+    ('ADA031', 'Arm'),
+]
 
 # -- General configuration ---------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#general-configuration
@@ -188,6 +202,14 @@ def inject_site_data(app, pagename, templatename, context, doctree):
         ],
         'switch_url': LANGUAGE_SWITCH_URL,
         'page': pagename + '.html',
+        'tutorials': [
+            {
+                'sku': sku,
+                'label': label,
+                'href': PROJECTS_URL % sku.lower(),
+            }
+            for sku, label in TUTORIALS
+        ],
     }
 
 

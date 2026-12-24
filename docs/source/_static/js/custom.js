@@ -281,20 +281,33 @@
     /* ----------------------------------------------------------------------
        1. top navigation bar
        ---------------------------------------------------------------------- */
+    /* Target page in another language. The language is a path segment
+       (/zh_CN/products/x.html), so swapping that segment works on localhost,
+       on file:// and under a /<lang>/<version>/ deployment alike. The
+       configured switch_url is only a fallback for hosts where it is not. */
+    function languageHref(code) {
+        var path = location.pathname || '';
+        var segment = '/' + LANG + '/';
+        if (path.indexOf(segment) !== -1) {
+            return path.replace(segment, '/' + code + '/') +
+                (location.search || '') + (location.hash || '');
+        }
+        var template = SITE.switch_url || '';
+        if (!template) return '#';
+        return template.replace(/\{lang\}/g, code)
+            .replace(/\{page\}/g, SITE.page || 'index.html');
+    }
+
     function buildLanguageItem() {
         var langs = (SITE.languages && SITE.languages.length)
             ? SITE.languages
             : [{ code: 'en', name: 'English' }];
-        var template = SITE.switch_url || '';
-        var page = SITE.page || 'index.html';
         var currentName = 'English';
 
         var entries = langs.map(function (l) {
             if (l.code === LANG) currentName = l.name;
-            var href = template
-                ? template.replace(/\{lang\}/g, l.code).replace(/\{page\}/g, page)
-                : '#';
-            return '<a href="' + href + '" hreflang="' + l.code + '" lang="' + l.code + '"' +
+            return '<a href="' + languageHref(l.code) + '" hreflang="' + l.code +
+                '" lang="' + l.code + '"' +
                 (l.code === LANG ? ' class="current" aria-current="true"' : '') + '>' +
                 l.name + '</a>';
         }).join('');
@@ -378,6 +391,36 @@
         var rect = content.getBoundingClientRect();
         bar.style.left = rect.left + 'px';
         bar.style.width = rect.width + 'px';
+    }
+
+    /* ----------------------------------------------------------------------
+       1b. sidebar: Tutorial section, one entry per SKU
+       Every tutorial is its own project, so the links point at
+       /projects/<sku>/ instead of a local page.
+       ---------------------------------------------------------------------- */
+    function addSidebarTutorials() {
+        var items = SITE.tutorials || [];
+        var menu = document.querySelector('.wy-menu-vertical');
+        if (!items.length || !menu) return;
+
+        var block = el('div', { 'class': 'ad-side-tutorial' });
+        block.innerHTML =
+            '<p class="caption" role="heading"><span class="caption-text">' +
+            t('nav.tutorial') + '</span></p><ul>' +
+            items.map(function (x) {
+                return '<li class="toctree-l1"><a class="reference external" href="' +
+                    x.href + '" title="' + x.sku + '">' +
+                    '<span class="ad-sku">' + x.sku + '</span>' +
+                    (x.label ? '-' + x.label : '') + '</a></li>';
+            }).join('') + '</ul>';
+
+        // sits directly above the last caption block (About Adeept)
+        var captions = menu.querySelectorAll('p.caption');
+        if (captions.length) {
+            menu.insertBefore(block, captions[captions.length - 1]);
+        } else {
+            menu.appendChild(block);
+        }
     }
 
     /* ----------------------------------------------------------------------
@@ -556,6 +599,7 @@
         initLocale();
         addFontAwesome();
         setNavBar();
+        addSidebarTutorials();
         updateNavBarLayout();
         fillPageChrome();
         addCopyButtons();
