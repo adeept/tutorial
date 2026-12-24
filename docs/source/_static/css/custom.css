@@ -35,8 +35,10 @@
 }
 
 .wy-side-nav-search > a img.logo {
-    max-width: 88%;
-    margin: 0.6em auto 0.4em;
+    /* sidebar logo: width-capped so a wide logo cannot dominate the panel */
+    max-width: 120px;
+    height: auto;
+    margin: 0.9em auto 0.6em;
 }
 
 .wy-menu-vertical header,
@@ -210,21 +212,9 @@ table.docutils.product-table td:nth-child(2) {
     white-space: nowrap;
 }
 
-/* purchase button */
-.purchase-icon {
-    display: inline-block;
-    transition: transform 0.15s ease, opacity 0.15s ease;
-    opacity: 0.85;
-}
-
-.purchase-icon:hover {
-    transform: translateY(-2px);
-    opacity: 1;
-}
-
-/* the purchase image is wrapped in a link – no border on it */
+/* product photos and placeholders sit in a table cell – no link styling */
 table.docutils.product-table td a img,
-table.docutils.product-table .purchase-icon {
+table.docutils.product-table .product-image {
     border: none !important;
     padding: 0 !important;
     box-shadow: none !important;

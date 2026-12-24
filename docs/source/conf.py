@@ -77,13 +77,37 @@ html_theme_options = {
 html_show_sourcelink = False
 
 # -- Multi-language docs -----------------------------------------------------
-# Sphinx gettext workflow: `make gettext`, translate the .po files under
-# docs/locales/<lang>/LC_MESSAGES/, then build with `-D language=<lang>`.
+# English is the source language and the default. The other four languages are
+# built from the same sources with the gettext catalogues in docs/locales/.
+#
+#   python docs/build_all.py            # every language -> docs/build/html/<lang>/
+#   sphinx-build -D language=fr ...     # one language, by hand
+#
+# Strings that have no translation yet simply fall back to English, so a locale
+# can be shipped before its catalogue is complete.
 
-language = 'en'
+LANGUAGES = [
+    ('en', 'English'),
+    ('zh_CN', '简体中文'),
+    ('fr', 'Français'),
+    ('de', 'Deutsch'),
+    ('ru', 'Русский'),
+]
+
+# ADEEPT_LANGUAGE lets build_all.py build one locale per invocation; an explicit
+# `-D language=...` (what Read the Docs passes for a translation project) wins.
+language = os.environ.get('ADEEPT_LANGUAGE', 'en')
+
 locale_dirs = ['../locales/']
 gettext_compact = False
-gettext_uuid = True
+
+# Target of the language switcher. Read by custom.js; {lang} and {page} are
+# replaced at runtime. Point it at the local build when previewing:
+#   $env:ADEEPT_LANGUAGE_SWITCH_URL = 'http://127.0.0.1:8000/{lang}/{page}'
+LANGUAGE_SWITCH_URL = os.environ.get(
+    'ADEEPT_LANGUAGE_SWITCH_URL',
+    'https://docs.adeept.com/{lang}/latest/{page}',
+)
 
 # -- Prolog: reusable inline roles shared by every page ----------------------
 
@@ -155,5 +179,18 @@ def combined_class_role(name, rawtext, text, lineno, inliner, options={}, conten
         return [prb], [msg]
 
 
+def inject_site_data(app, pagename, templatename, context, doctree):
+    """Hand the language list to the templates (and from there to custom.js)."""
+    context['site_data'] = {
+        'lang': app.config.language or 'en',
+        'languages': [
+            {'code': code, 'name': name} for code, name in LANGUAGES
+        ],
+        'switch_url': LANGUAGE_SWITCH_URL,
+        'page': pagename + '.html',
+    }
+
+
 def setup(app):
     app.add_role("combo", combined_class_role)
+    app.connect('html-page-context', inject_site_data)

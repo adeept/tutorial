@@ -1,0 +1,123 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-2026, Adeept.com All Rights Reserved.
+# This file is distributed under the same license as the Adeept Docs
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Adeept Docs v1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 16:52+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: de\n"
+"Language-Team: de <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/about-adeept/support.rst:3
+msgid "Support"
+msgstr ""
+
+#: ../../source/about-adeept/support.rst:5
+msgid "We are responsible for our products."
+msgstr ""
+
+#: ../../source/about-adeept/support.rst:8
+msgid "Before contacting us"
+msgstr ""
+
+#: ../../source/about-adeept/support.rst:10
+msgid "Read the tutorial page of your kit (see :ref:`products_by_sku`)."
+msgstr ""
+
+#: ../../source/about-adeept/support.rst:11
+msgid ""
+"Check that the power supply meets the requirement in the tutorial — most "
+"\"board does not boot\" and \"servo jitters\" reports come from an under-"
+"powered supply."
+msgstr ""
+
+#: ../../source/about-adeept/support.rst:14
+msgid ""
+"Re-download the code from the download package and run the first example "
+"again, to rule out a modified file."
+msgstr ""
+
+#: ../../source/about-adeept/support.rst:18
+msgid "When you contact us"
+msgstr ""
+
+#: ../../source/about-adeept/support.rst:20
+msgid "Please include:"
+msgstr ""
+
+#: ../../source/about-adeept/support.rst:22
+msgid "SKU (for example ``ADR019``) and the order number"
+msgstr ""
+
+#: ../../source/about-adeept/support.rst:23
+msgid "Raspberry Pi / Arduino model and OS or IDE version"
+msgstr ""
+
+#: ../../source/about-adeept/support.rst:24
+msgid "What you did, what you expected, what happened"
+msgstr ""
+
+#: ../../source/about-adeept/support.rst:25
+msgid "Photos of the wiring and, if a program fails, the complete error output"
+msgstr ""
+
+#: ../../source/about-adeept/support.rst:28
+msgid "What we cover"
+msgstr ""
+
+#: ../../source/about-adeept/support.rst:36
+msgid "Case"
+msgstr ""
+
+#: ../../source/about-adeept/support.rst:37
+msgid "What we do"
+msgstr ""
+
+#: ../../source/about-adeept/support.rst:38
+msgid "Damaged or missing part"
+msgstr ""
+
+#: ../../source/about-adeept/support.rst:39
+msgid "Replace it after confirming the order"
+msgstr ""
+
+#: ../../source/about-adeept/support.rst:40
+msgid "Kit does not work as documented"
+msgstr ""
+
+#: ../../source/about-adeept/support.rst:41
+msgid "Diagnose with you; fix the code or the tutorial when the fault is ours"
+msgstr ""
+
+#: ../../source/about-adeept/support.rst:42
+msgid "Tutorial unclear or wrong"
+msgstr ""
+
+#: ../../source/about-adeept/support.rst:43
+msgid "Correct the online tutorial and the PDF"
+msgstr ""
+
+#: ../../source/about-adeept/support.rst:44
+msgid "Out-of-warranty hardware fault"
+msgstr ""
+
+#: ../../source/about-adeept/support.rst:45
+msgid "Offer a replacement part at cost"
+msgstr ""
+
+#: ../../source/about-adeept/support.rst:47
+msgid "Contact: support@adeept.com — see :doc:`contact` for the response time."
+msgstr ""
+

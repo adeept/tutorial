@@ -25,7 +25,9 @@ div.wy-nav-content {
     position: fixed;
     top: 0;
     height: var(--ad-nav-height);
-    z-index: 1000;
+    /* above #doc-notice (1002), or the announcement button covers the
+       language menu when it opens under it */
+    z-index: 1010;
     box-sizing: border-box;
     background: linear-gradient(to bottom, var(--ad-nav-top), var(--ad-nav-bottom));
     border-bottom: 1px solid var(--ad-nav-bottom);
@@ -160,6 +162,42 @@ nav.wy-nav-top {
     display: none !important;
 }
 
+/* ---- language switcher ---------------------------------------------------
+ * Last item in the bar, width driven by its label instead of an equal share.
+ * The menu itself reuses .dropDownContent, so it inherits the hover behaviour.
+ */
+.nav_fn ul .nav-lang {
+    flex: 0 0 auto;
+    padding: 0 0.15em;
+}
+
+.nav_fn .nav-lang a.dropBtn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35em;
+    padding: 0 0.55em;
+}
+
+.nav_fn .nav-lang .lang-name {
+    max-width: 8em;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.nav_fn .nav-lang .dropDownContent a.current {
+    color: var(--ad-primary);
+    font-weight: 600;
+}
+
+.nav_fn .nav-lang .dropDownContent a.current::after {
+    content: ' \2713';
+}
+
+/* tap support: hover is not available on touch screens */
+.nav_fn .nav-lang.open .dropDownContent:not(:empty) {
+    display: block;
+}
+
 @media screen and (max-width: 767px) {
     .nav_fn ul .nav-side-toggle {
         display: flex;
@@ -172,5 +210,12 @@ nav.wy-nav-top {
     }
     .nav_fn a.dropBtn {
         font-size: 0.78rem;
+    }
+    /* icon only, so the bar keeps room for the menu items */
+    .nav_fn .nav-lang .lang-name {
+        display: none;
+    }
+    .nav_fn .nav-lang a.dropBtn {
+        padding: 0 0.45em;
     }
 }

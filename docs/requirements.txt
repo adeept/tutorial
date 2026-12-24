@@ -2,5 +2,9 @@
 sphinx>=8.1,<10
 sphinx-rtd-theme>=3.0,<4
 
+# Only needed for `make translations` (gettext extraction + .po updates),
+# not for a normal HTML build.
+sphinx-intl>=2.2
+
 # Optional: page analytics. Uncomment here and in docs/source/conf.py.
 # sphinxcontrib-googleanalytics>=0.4

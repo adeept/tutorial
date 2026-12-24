@@ -1,0 +1,62 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-2026, Adeept.com All Rights Reserved.
+# This file is distributed under the same license as the Adeept Docs
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Adeept Docs v1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 17:06+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: zh_CN\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/products/esp32.rst:2
+msgid "Control Boards"
+msgstr ""
+
+#: ../../source/products/esp32.rst:11 ../../source/products/esp32.rst:29
+#: ../../source/products/esp32.rst:47 ../../source/products/esp32.rst:65
+msgid "Image"
+msgstr ""
+
+#: ../../source/products/esp32.rst:12 ../../source/products/esp32.rst:30
+#: ../../source/products/esp32.rst:48 ../../source/products/esp32.rst:66
+msgid "SKU"
+msgstr ""
+
+#: ../../source/products/esp32.rst:13 ../../source/products/esp32.rst:31
+#: ../../source/products/esp32.rst:49 ../../source/products/esp32.rst:67
+msgid "Name"
+msgstr ""
+
+#: ../../source/products/esp32.rst:76
+msgid "ESP32_PLACEHOLDER"
+msgstr ""
+
+#: ../../source/products/esp32.rst:17 ../../source/products/esp32.rst:35
+#: ../../source/products/esp32.rst:53 ../../source/products/esp32.rst:71
+msgid "*Coming soon*"
+msgstr ""
+
+#: ../../source/products/esp32.rst:20
+msgid "Expansion Boards"
+msgstr ""
+
+#: ../../source/products/esp32.rst:38
+msgid "Robots"
+msgstr ""
+
+#: ../../source/products/esp32.rst:56
+msgid "Learning Kits"
+msgstr ""
+

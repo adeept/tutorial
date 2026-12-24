@@ -1,0 +1,196 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-2026, Adeept.com All Rights Reserved.
+# This file is distributed under the same license as the Adeept Docs
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Adeept Docs v1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 17:06+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: de\n"
+"Language-Team: de <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/products/products.rst:5
+msgid "By Series"
+msgstr ""
+
+#: ../../source/products/products.rst:7
+msgid ""
+"Adeept products are grouped by the controller family they build on, and "
+"inside each family by product type. Every product links to its own "
+"tutorial project, published at ``/projects/<sku>/`` on this site."
+msgstr ""
+
+#: ../../source/products/products.rst:12
+msgid "Raspberry Pi Series"
+msgstr ""
+
+#: ../../source/products/esp32.rst:20 ../../source/products/raspberry-pi.rst:2
+msgid "Expansion Boards"
+msgstr ""
+
+#: ../../source/products/arduino.rst:11 ../../source/products/arduino.rst:29
+#: ../../source/products/arduino.rst:47 ../../source/products/esp32.rst:11
+#: ../../source/products/esp32.rst:29 ../../source/products/esp32.rst:47
+#: ../../source/products/esp32.rst:65 ../../source/products/raspberry-pi.rst:11
+#: ../../source/products/raspberry-pi.rst:29
+#: ../../source/products/raspberry-pi.rst:47
+#: ../../source/products/raspberry-pi.rst:65
+msgid "Image"
+msgstr ""
+
+#: ../../source/products/arduino.rst:12 ../../source/products/arduino.rst:30
+#: ../../source/products/arduino.rst:48 ../../source/products/esp32.rst:12
+#: ../../source/products/esp32.rst:30 ../../source/products/esp32.rst:48
+#: ../../source/products/esp32.rst:66 ../../source/products/raspberry-pi.rst:12
+#: ../../source/products/raspberry-pi.rst:30
+#: ../../source/products/raspberry-pi.rst:48
+#: ../../source/products/raspberry-pi.rst:66
+msgid "SKU"
+msgstr ""
+
+#: ../../source/products/arduino.rst:13 ../../source/products/arduino.rst:31
+#: ../../source/products/arduino.rst:49 ../../source/products/esp32.rst:13
+#: ../../source/products/esp32.rst:31 ../../source/products/esp32.rst:49
+#: ../../source/products/esp32.rst:67 ../../source/products/raspberry-pi.rst:13
+#: ../../source/products/raspberry-pi.rst:31
+#: ../../source/products/raspberry-pi.rst:49
+#: ../../source/products/raspberry-pi.rst:67
+msgid "Name"
+msgstr ""
+
+#: ../../source/products/raspberry-pi.rst:80
+msgid "RPI_PLACEHOLDER"
+msgstr ""
+
+#: ../../source/products/arduino.rst:17 ../../source/products/esp32.rst:17
+#: ../../source/products/esp32.rst:35 ../../source/products/esp32.rst:53
+#: ../../source/products/esp32.rst:71 ../../source/products/raspberry-pi.rst:17
+#: ../../source/products/raspberry-pi.rst:35
+#: ../../source/products/raspberry-pi.rst:53
+msgid "*Coming soon*"
+msgstr ""
+
+#: ../../source/products/raspberry-pi.rst:20
+msgid "Control Boards & Modules"
+msgstr ""
+
+#: ../../source/products/arduino.rst:38 ../../source/products/esp32.rst:56
+#: ../../source/products/raspberry-pi.rst:38
+msgid "Learning Kits"
+msgstr ""
+
+#: ../../source/products/arduino.rst:20 ../../source/products/esp32.rst:38
+#: ../../source/products/raspberry-pi.rst:56
+msgid "Robots"
+msgstr ""
+
+#: ../../source/products/raspberry-pi.rst:82
+msgid "ADR019.MAIN"
+msgstr ""
+
+#: ../../source/products/raspberry-pi.rst:71
+msgid "**Adeept PiCar-Pro V2.0 Smart Robot Car Kit**"
+msgstr ""
+
+#: ../../source/products/raspberry-pi.rst:84
+msgid "ADR015.MAIN"
+msgstr ""
+
+#: ../../source/products/raspberry-pi.rst:75
+msgid "**Adeept RaspClaws-Metal Hexapod Robot Kit**"
+msgstr ""
+
+#: ../../source/products/products.rst:17
+msgid "Arduino Series"
+msgstr ""
+
+#: ../../source/products/arduino.rst:2 ../../source/products/esp32.rst:2
+msgid "Control Boards"
+msgstr ""
+
+#: ../../source/products/arduino.rst:58
+msgid "ARDUINO_PLACEHOLDER"
+msgstr ""
+
+#: ../../source/products/arduino.rst:60
+msgid "ADA031.MAIN"
+msgstr ""
+
+#: ../../source/products/arduino.rst:35
+msgid "**Adeept 4-DOF Robotic Arm Kit V4.0**"
+msgstr ""
+
+#: ../../source/products/arduino.rst:62
+msgid "ADA010.MAIN"
+msgstr ""
+
+#: ../../source/products/arduino.rst:53
+msgid "**Adeept Mega 2560 Starter Kit**"
+msgstr ""
+
+#: ../../source/products/products.rst:22
+msgid "ESP32 Series"
+msgstr ""
+
+#: ../../source/products/esp32.rst:76
+msgid "ESP32_PLACEHOLDER"
+msgstr ""
+
+#~ msgid ""
+#~ "Adeept products are grouped by the "
+#~ "controller family they build on. Every"
+#~ " product links to its own tutorial"
+#~ " project, published at ``/projects/<sku>/`` "
+#~ "on this site."
+#~ msgstr ""
+
+#~ msgid "Robot Kits"
+#~ msgstr ""
+
+#~ msgid "Purchase"
+#~ msgstr ""
+
+#~ msgid "|PurchaseADR019|"
+#~ msgstr ""
+
+#~ msgid "|PurchaseADR015|"
+#~ msgstr ""
+
+#~ msgid "Accessories"
+#~ msgstr ""
+
+#~ msgid "ACCESSORY_PLACEHOLDER"
+#~ msgstr ""
+
+#~ msgid "**Adeept Camera Module for Raspberry Pi**"
+#~ msgstr ""
+
+#~ msgid "|PurchaseStore|"
+#~ msgstr ""
+
+#~ msgid "**Adeept Battery Pack for Raspberry Pi Robot Kits**"
+#~ msgstr ""
+
+#~ msgid "Robot Arms"
+#~ msgstr ""
+
+#~ msgid "|PurchaseADA031|"
+#~ msgstr ""
+
+#~ msgid "Starter Kits"
+#~ msgstr ""
+
+#~ msgid "|PurchaseADA010|"
+#~ msgstr ""
+

@@ -20,18 +20,49 @@ sphinx-build -b html docs/source docs/build/html
 
 Open `docs/build/html/index.html`. On Windows, `docs\make.bat html` works too.
 
+## Languages
+
+The site is built once per language straight from the same sources:
+
+| Code | Language |
+| --- | --- |
+| `en` | English — source language, default |
+| `zh_CN` | 简体中文 |
+| `fr` | Français |
+| `de` | Deutsch |
+| `ru` | Русский |
+
+```bash
+python docs/build_all.py        # every locale -> docs/build/html/<lang>/
+python docs/build_all.py -l zh_CN ru
+python docs/serve.py            # build + preview on http://127.0.0.1:8000/
+```
+
+`docs/serve.py` points the language switcher at localhost, so the menu can be
+clicked through. A deployed build puts each locale under `/<lang>/` — the
+switcher target is `LANGUAGE_SWITCH_URL` in `docs/source/conf.py`
+(`https://docs.adeept.com/{lang}/latest/{page}` by default).
+
+Adding a language: append it to `LANGUAGES` in `conf.py`, add a `STRINGS.<code>`
+table in `_static/js/custom.js`, run `make translations`, then build. Full
+workflow and translator rules: `docs/locales/README.md`.
+
+Anything not translated yet falls back to English, so a locale can ship with a
+partial catalogue.
+
 ## Layout
 
 ```
 docs/
   source/
-    conf.py              # Sphinx config, brand URLs, extensions
+    conf.py              # Sphinx config, brand URLs, extensions, LANGUAGES
     index.rst            # home page: SKU link + series link + About
     products/
       products.rst       # "By Series", includes the series pages below
       by_sku.rst         # one row per product, sorted by SKU
-      raspberry-pi.rst   # Raspberry Pi series card table
-      arduino.rst        # Arduino series card table
+      raspberry-pi.rst   # Raspberry Pi: expansion, control, kits, robots
+      arduino.rst        # Arduino: control, robots, kits
+      esp32.rst          # ESP32: control, expansion, robots, kits
     about-adeept/
       tutorial.rst       # materials download (materials_download label)
       support.rst        # what to send us, what we cover
@@ -39,13 +70,16 @@ docs/
       about.rst          # what this site is and how it is built
     _static/
       css/               # color-roles.css, custom.css, navigationStyle.css
-      js/custom.js       # top nav, footer, copy buttons, zoom, controls, notice
+      js/custom.js       # top nav + language menu, footer, copy, zoom, notice
       style/             # extra inline roles pulled in by rst_prolog
       images/            # logo, favicon, cart icon, placeholders
       products/<series>/ # product photos, one file per SKU
-    _templates/          # layout.html, breadcrumbs.html, footer.html
-  locales/               # gettext .po files for translated builds
+    _templates/          # layout.html (injects language data), breadcrumbs, footer
+  locales/<lang>/LC_MESSAGES/*.po   # translated page text
+  build_all.py           # build every locale
+  serve.py               # local preview with a working language menu
 ```
+
 
 ## Replacing the artwork
 
@@ -53,10 +87,9 @@ Only images need changing — no `.rst` edit is required.
 
 | File | Used for | Suggested size |
 | --- | --- | --- |
-| `_static/images/logo.png` | sidebar logo (dark background, `logo_only`) | 640 × 200, transparent |
+| `_static/images/logo.png` | sidebar logo (dark background, `logo_only`; displayed at max 120 px wide) | 360 × 300, transparent |
 | `_static/images/adeept_favicon.png` | favicon + announcement panel icon | 256 × 256 |
-| `_static/images/cart.png` | purchase icon in every product table | 128 × 128 |
-| `_static/images/placeholder_product.png` | stand-in when a photo is missing | 800 × 600 |
+| `_static/images/placeholder_product.png` | stand-in when a photo is missing, and for empty categories | 800 × 600 |
 | `_static/products/<series>/<SKU>.MAIN.png` | product photo card | 800 × 600, same name |
 
 Brand colours live in `docs/source/_static/css/custom.css` under `:root`
@@ -68,16 +101,18 @@ Brand colours live in `docs/source/_static/css/custom.css` under `:root`
 1. Publish the product tutorial as its own project, slug = lower-case SKU
    (`ADR019` → `adr019`).
 2. Add one row to `products/by_sku.rst`.
-3. Add one row + image substitution to the matching series page
-   (`raspberry-pi.rst` / `arduino.rst`, or a new series file included from
-   `products/products.rst`).
+3. Add one row + image substitution to the matching category of the series page
+   (`raspberry-pi.rst` / `arduino.rst` / `esp32.rst`, or a new series file
+   included from `products/products.rst`). Replace the `*Coming soon*`
+   placeholder row when the category gets its first product.
 4. Drop the photo at `_static/products/<series>/<SKU>.MAIN.png`.
 
 ## Configuration to review before publishing
 
 - `conf.py` → `DOCS_SITE_URL` (all cross-project links come from it)
 - `conf.py` → `copyright`, `author`
-- `_static/js/custom.js` → `CONFIG` block: nav items, store links, YouTube
-  handle, announcement text
+- `conf.py` → `LANGUAGES`, `LANGUAGE_SWITCH_URL` (languages offered + where the
+  switcher sends people)
+- `_static/js/custom.js` → `STRINGS` (UI text per locale) and the `CONFIG`
+  block: nav items, store links, YouTube handle
 - `about-adeept/tutorial.rst` → every `REPLACE_...` download URL
-- `products/*.rst` → every `:target:` of the purchase icons

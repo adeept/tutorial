@@ -1,0 +1,80 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-2026, Adeept.com All Rights Reserved.
+# This file is distributed under the same license as the Adeept Docs
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Adeept Docs v1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 16:52+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: fr\n"
+"Language-Team: fr <LL@li.org>\n"
+"Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : n != 0 && n % "
+"1000000 == 0 ? 1 : 2;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/about-adeept/about.rst:3
+msgid "About Adeept"
+msgstr ""
+
+#: ../../source/about-adeept/about.rst:5
+msgid ""
+"Adeept designs and manufactures open-source learning kits and robotics "
+"kits for Raspberry Pi, Arduino and single-board computers."
+msgstr ""
+
+#: ../../source/about-adeept/about.rst:9
+msgid "What we publish here"
+msgstr ""
+
+#: ../../source/about-adeept/about.rst:11
+msgid ""
+"A tutorial project for every kit, each versioned on its own "
+"(``/projects/<sku>/``)"
+msgstr ""
+
+#: ../../source/about-adeept/about.rst:13
+msgid "The download package for every kit (code, PDF tutorial, datasheets, tools)"
+msgstr ""
+
+#: ../../source/about-adeept/about.rst:14
+msgid "A single index so a customer holding only the box can reach the right page"
+msgstr ""
+
+#: ../../source/about-adeept/about.rst:17
+msgid "How the documentation is organised"
+msgstr ""
+
+#: ../../source/about-adeept/about.rst:19
+msgid ""
+"This site is the top-level project. It holds the navigation, the SKU "
+"index and the support pages only. Every product tutorial is a **separate "
+"documentation project**, published independently — updating one kit never"
+" touches another."
+msgstr ""
+
+#: ../../source/about-adeept/about.rst:23
+msgid ""
+"Adding a kit means: publish its tutorial project, then add one row to "
+":ref:`products_by_sku` and one row to the matching series page."
+msgstr ""
+
+#: ../../source/about-adeept/about.rst:27
+msgid "License and reuse"
+msgstr ""
+
+#: ../../source/about-adeept/about.rst:29
+msgid ""
+"Tutorial text and example code are released for use with the kit they "
+"belong to. Redistribution of the full package requires written "
+"permission."
+msgstr ""
+

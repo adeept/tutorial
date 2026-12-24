@@ -4,9 +4,9 @@
 By Series
 ################################################################
 
-Adeept products are grouped by the controller family they build on.
-Every product links to its own tutorial project, published at
-``/projects/<sku>/`` on this site.
+Adeept products are grouped by the controller family they build on, and inside
+each family by product type. Every product links to its own tutorial project,
+published at ``/projects/<sku>/`` on this site.
 
 Raspberry Pi Series
 ================================================================
@@ -17,3 +17,8 @@ Arduino Series
 ================================================================
 
 .. include:: arduino.rst
+
+ESP32 Series
+================================================================
+
+.. include:: esp32.rst

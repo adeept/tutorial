@@ -1,0 +1,103 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-2026, Adeept.com All Rights Reserved.
+# This file is distributed under the same license as the Adeept Docs
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Adeept Docs v1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 16:52+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: ru\n"
+"Language-Team: ru <LL@li.org>\n"
+"Plural-Forms: nplurals=3; plural=n % 10 == 1 && n % 100 != 11 ? 0 : n % 10 >= 2 && n % "
+"10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? 1 : 2;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/index.rst:37
+msgid "Products"
+msgstr "Продукты"
+
+#: ../../source/index.rst:46
+msgid "About Adeept"
+msgstr "О компании Adeept"
+
+#: ../../source/index.rst:3
+msgid "Adeept Documentation"
+msgstr "Документация Adeept"
+
+#: ../../source/index.rst:5
+msgid "This is the product documentation site for Adeept."
+msgstr "Это сайт документации на продукцию Adeept."
+
+#: ../../source/index.rst:8
+msgid "Welcome"
+msgstr "Добро пожаловать"
+
+#: ../../source/index.rst:10
+msgid "Thank you for choosing Adeept products!"
+msgstr "Спасибо за выбор продукции Adeept!"
+
+#: ../../source/index.rst:13
+msgid "Get Product Tutorial"
+msgstr "Получить руководство по продукту"
+
+#: ../../source/index.rst:15
+msgid "Click on the link below to obtain your product tutorial."
+msgstr "Нажмите ссылку ниже, чтобы получить руководство для вашего продукта."
+
+#: ../../source/index.rst:17
+msgid ":ref:`Select by SKU (the ADR / ADA No. on the product box) <products_by_sku>`"
+msgstr ":ref:`Выбрать по SKU (номер ADR / ADA на упаковке) <products_by_sku>`"
+
+#: ../../source/index.rst:19
+msgid ":ref:`Browse by Series <products>`"
+msgstr ":ref:`Просмотр по сериям <products>`"
+
+#: ../../source/index.rst:22
+msgid ":red:`Product quality issues`"
+msgstr ":red:`Проблемы с качеством продукции`"
+
+#: ../../source/index.rst:23
+msgid ":red:`Technical support`"
+msgstr ":red:`Техническая поддержка`"
+
+#: ../../source/index.rst:24
+msgid ":red:`Any other questions / supports`"
+msgstr ":red:`Другие вопросы / запросы в поддержку`"
+
+#: ../../source/index.rst:26
+msgid "Please contact us via: support@adeept.com"
+msgstr "Свяжитесь с нами: support@adeept.com"
+
+#: ../../source/index.rst:27
+msgid "We are responsible for our products."
+msgstr "Мы отвечаем за свою продукцию."
+
+#: ../../source/index.rst:30
+msgid ":red:`製品品質の問題`"
+msgstr ""
+
+#: ../../source/index.rst:31
+msgid ":red:`テクニカルサポート`"
+msgstr ""
+
+#: ../../source/index.rst:32
+msgid ":red:`その他の質問 / サポート`"
+msgstr ""
+
+#: ../../source/index.rst:34
+msgid "お問い合わせは support@adeept.com までお願いします。"
+msgstr ""
+
+#: ../../source/index.rst:35
+msgid "当社は自社製品に対して責任を負います。"
+msgstr ""
+
