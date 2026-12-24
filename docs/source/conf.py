@@ -6,6 +6,7 @@
 import os
 import pathlib
 import sys
+from datetime import date
 
 sys.path.insert(0, pathlib.Path(__file__).parents[2].resolve().as_posix())
 
@@ -13,7 +14,7 @@ sys.path.insert(0, pathlib.Path(__file__).parents[2].resolve().as_posix())
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#project-information
 
 project = 'Adeept Docs'
-copyright = '2015-2026, Adeept'
+copyright = f'2014-{date.today().year}, Adeept.com All Rights Reserved.'
 author = 'Adeept'
 release = 'v1.0.0'
 version = 'v1.0.0'

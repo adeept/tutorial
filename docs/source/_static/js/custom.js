@@ -16,7 +16,7 @@
         siteUrl: 'https://docs.adeept.com/en/latest/',
         supportEmail: 'support@adeept.com',
         copyrightHolder: 'Adeept',
-        copyrightStartYear: 2015,
+        copyrightStartYear: 2014,
 
         nav: [
             { label: 'Home', href: 'https://docs.adeept.com/en/latest/' },
@@ -24,7 +24,7 @@
                 label: 'Store', href: '#', items: [
                     { label: 'Official Store', href: 'https://www.adeept.com/' },
                     { label: 'Amazon', href: 'https://www.adeept.com/' },
-                    { label: 'AliExpress', href: 'https://www.adeept.com/' }
+                    { label: 'AliExpress', href: 'https://adeept.aliexpress.com/' }
                 ]
             },
             { label: 'Tutorial', href: 'https://docs.adeept.com/en/latest/about-adeept/tutorial.html' },
