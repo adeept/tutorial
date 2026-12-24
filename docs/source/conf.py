@@ -24,7 +24,7 @@ version = 'v1.0.0'
 # "go to the product tutorial" link on this site is built from them, and each
 # product tutorial is its own Read the Docs project: /projects/<sku>/en/latest/
 
-DOCS_SITE_URL = 'https://https://docs.adeept.com/en/latest/'
+DOCS_SITE_URL = 'https://docs.adeept.com/en/latest/'
 PROJECTS_URL = DOCS_SITE_URL + 'projects/%s/en/latest/'
 
 # -- General configuration ---------------------------------------------------
