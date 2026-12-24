@@ -1,7 +1,7 @@
 # Adeept Tutorial Online
 
-<img src="docs/source/_static/images/adeept_logo.png" alt="adeept-logo" width="320"/>
-<!-- Placeholder logo — replace docs/source/_static/images/adeept_logo.png -->
+<img src="docs/source/_static/images/logo.png" alt="adeept-logo" width="320"/>
+<!-- Placeholder logo — replace docs/source/_static/images/logo.png -->
 
 Top-level documentation site for Adeept product tutorials.
 Each product tutorial is a **separate** Read the Docs project served from
@@ -53,7 +53,7 @@ Only images need changing — no `.rst` edit is required.
 
 | File | Used for | Suggested size |
 | --- | --- | --- |
-| `_static/images/adeept_logo.png` | sidebar logo (dark background, `logo_only`) | 640 × 200, transparent |
+| `_static/images/logo.png` | sidebar logo (dark background, `logo_only`) | 640 × 200, transparent |
 | `_static/images/adeept_favicon.png` | favicon + announcement panel icon | 256 × 256 |
 | `_static/images/cart.png` | purchase icon in every product table | 128 × 128 |
 | `_static/images/placeholder_product.png` | stand-in when a photo is missing | 800 × 600 |

@@ -60,7 +60,7 @@ html_static_path = ['_static']
 
 # Placeholder artwork: drop your own files in with the same names.
 html_favicon = "_static/images/adeept_favicon.png"
-html_logo = "_static/images/adeept_logo.png"
+html_logo = "_static/images/logo.png"
 
 html_theme = 'sphinx_rtd_theme'
 html_theme_options = {
