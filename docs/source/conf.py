@@ -37,6 +37,7 @@ PROJECTS_URL = DOCS_SITE_ROOT + 'projects/%s/en/latest/'
 TUTORIALS = [
     ('ADR015', 'Metal'),
     ('ADR019', 'PiCar'),
+    ('ADM133', 'HAT'),
     ('ADA010', 'Mega'),
     ('ADA031', 'Arm'),
 ]

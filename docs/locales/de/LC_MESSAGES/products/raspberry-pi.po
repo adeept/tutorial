@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Adeept Docs v1.0.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-24 17:06+0800\n"
+"POT-Creation-Date: 2026-12-25 15:00+0800\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: de\n"
@@ -45,18 +45,25 @@ msgstr ""
 msgid "Name"
 msgstr ""
 
-#: ../../source/products/raspberry-pi.rst:80
-msgid "RPI_PLACEHOLDER"
+#: ../../source/products/raspberry-pi.rst:82
+msgid "ADM133.MAIN"
 msgstr ""
 
 #: ../../source/products/raspberry-pi.rst:17
-#: ../../source/products/raspberry-pi.rst:35
-#: ../../source/products/raspberry-pi.rst:53
-msgid "*Coming soon*"
+msgid "**Adeept Robot HAT V3 Expansion Board for Raspberry Pi**"
 msgstr ""
 
 #: ../../source/products/raspberry-pi.rst:20
 msgid "Control Boards & Modules"
+msgstr ""
+
+#: ../../source/products/raspberry-pi.rst:80
+msgid "RPI_PLACEHOLDER"
+msgstr ""
+
+#: ../../source/products/raspberry-pi.rst:35
+#: ../../source/products/raspberry-pi.rst:53
+msgid "*Coming soon*"
 msgstr ""
 
 #: ../../source/products/raspberry-pi.rst:38
@@ -67,7 +74,7 @@ msgstr ""
 msgid "Robots"
 msgstr ""
 
-#: ../../source/products/raspberry-pi.rst:82
+#: ../../source/products/raspberry-pi.rst:84
 msgid "ADR019.MAIN"
 msgstr ""
 
@@ -75,7 +82,7 @@ msgstr ""
 msgid "**Adeept PiCar-Pro V2.0 Smart Robot Car Kit**"
 msgstr ""
 
-#: ../../source/products/raspberry-pi.rst:84
+#: ../../source/products/raspberry-pi.rst:86
 msgid "ADR015.MAIN"
 msgstr ""
 

@@ -32,6 +32,12 @@ Find the number printed on the product box or on the board silkscreen
      -  :Adeept:`Open <adr019>`
      -  :ref:`Get <materials_download>`
 
+   * -  **ADM133**
+     -  Adeept Robot HAT V3 Expansion Board for Raspberry Pi
+     -  Raspberry Pi
+     -  :Adeept:`Open <adm133>`
+     -  :ref:`Get <materials_download>`
+
    * -  **ADA010**
      -  Adeept Mega 2560 Starter Kit
      -  Arduino

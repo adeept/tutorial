@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Adeept Docs v1.0.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-24 16:52+0800\n"
+"POT-Creation-Date: 2026-12-25 15:00+0800\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: de\n"
@@ -59,6 +59,7 @@ msgid "Adeept RaspClaws-Metal Hexapod Robot Kit"
 msgstr ""
 
 #: ../../source/products/by_sku.rst:25 ../../source/products/by_sku.rst:31
+#: ../../source/products/by_sku.rst:37
 msgid "Raspberry Pi"
 msgstr ""
 
@@ -68,6 +69,7 @@ msgstr ""
 
 #: ../../source/products/by_sku.rst:27 ../../source/products/by_sku.rst:33
 #: ../../source/products/by_sku.rst:39 ../../source/products/by_sku.rst:45
+#: ../../source/products/by_sku.rst:51
 msgid ":ref:`Get <materials_download>`"
 msgstr ""
 
@@ -84,34 +86,46 @@ msgid ":Adeept:`Open <adr019>`"
 msgstr ""
 
 #: ../../source/products/by_sku.rst:35
-msgid "**ADA010**"
+msgid "**ADM133**"
 msgstr ""
 
 #: ../../source/products/by_sku.rst:36
-msgid "Adeept Mega 2560 Starter Kit"
-msgstr ""
-
-#: ../../source/products/by_sku.rst:37 ../../source/products/by_sku.rst:43
-msgid "Arduino"
+msgid "Adeept Robot HAT V3 Expansion Board for Raspberry Pi"
 msgstr ""
 
 #: ../../source/products/by_sku.rst:38
-msgid ":Adeept:`Open <ada010>`"
+msgid ":Adeept:`Open <adm133>`"
 msgstr ""
 
 #: ../../source/products/by_sku.rst:41
-msgid "**ADA031**"
+msgid "**ADA010**"
 msgstr ""
 
 #: ../../source/products/by_sku.rst:42
-msgid "Adeept 4-DOF Robotic Arm Kit V4.0"
+msgid "Adeept Mega 2560 Starter Kit"
+msgstr ""
+
+#: ../../source/products/by_sku.rst:43 ../../source/products/by_sku.rst:49
+msgid "Arduino"
 msgstr ""
 
 #: ../../source/products/by_sku.rst:44
+msgid ":Adeept:`Open <ada010>`"
+msgstr ""
+
+#: ../../source/products/by_sku.rst:47
+msgid "**ADA031**"
+msgstr ""
+
+#: ../../source/products/by_sku.rst:48
+msgid "Adeept 4-DOF Robotic Arm Kit V4.0"
+msgstr ""
+
+#: ../../source/products/by_sku.rst:50
 msgid ":Adeept:`Open <ada031>`"
 msgstr ""
 
-#: ../../source/products/by_sku.rst:49
+#: ../../source/products/by_sku.rst:55
 msgid ""
 "Each tutorial link opens a separate documentation project "
 "(``/projects/<sku>/``). If a link reports *project not found*, the "

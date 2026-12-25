@@ -12,9 +12,9 @@ Expansion Boards
      -  SKU
      -  Name
 
-   * -  .. centered:: |RPI_PLACEHOLDER|
-     -  .. centered:: :combo:`gray:—`
-     -  *Coming soon*
+   * -  .. centered:: |ADM133.MAIN|
+     -  .. centered:: :Adeept:`ADM133 <adm133>`
+     -  **Adeept Robot HAT V3 Expansion Board for Raspberry Pi**
 
 Control Boards & Modules
 ----------------------------------------------------------------
@@ -78,6 +78,8 @@ Robots
    image substitution below. Keep rows sorted by SKU.
 
 .. |RPI_PLACEHOLDER| image:: ../_static/images/placeholder_product.png
+    :class: product-image
+.. |ADM133.MAIN| image:: ../_static/products/raspberry-pi/ADM133.MAIN.png
     :class: product-image
 .. |ADR019.MAIN| image:: ../_static/products/raspberry-pi/ADR019.MAIN.png
     :class: product-image
