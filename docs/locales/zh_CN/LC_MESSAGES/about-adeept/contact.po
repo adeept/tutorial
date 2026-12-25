@@ -1,26 +1,24 @@
-# SOME DESCRIPTIVE TITLE.
-# Copyright (C) 2014-2026, Adeept.com All Rights Reserved.
-# This file is distributed under the same license as the Adeept Docs
-# package.
-# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
-#
-#, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: Adeept Docs v1.0.0\n"
+"Project-Id-Version: adeept-tutorial\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-24 16:52+0800\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language: zh_CN\n"
-"Language-Team: zh_CN <LL@li.org>\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
+"POT-Creation-Date: 2026-12-25 06:23+0000\n"
+"PO-Revision-Date: 2026-12-25 06:48\n"
+"Last-Translator: \n"
+"Language-Team: Chinese Simplified\n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=utf-8\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.19.0\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Crowdin-Project: adeept-tutorial\n"
+"X-Crowdin-Project-ID: 965423\n"
+"X-Crowdin-Language: zh-CN\n"
+"X-Crowdin-File: /docs/build/i18n-source/about-adeept/contact.po\n"
+"X-Crowdin-File-ID: 9\n"
+"Language: zh_CN\n"
 
-#: ../../source/about-adeept/contact.rst:3 ../../source/about-adeept/contact.rst:12
+#: ../../source/about-adeept/contact.rst:3
+#: ../../source/about-adeept/contact.rst:12
 msgid "Contact"
 msgstr "联系我们"
 
@@ -61,8 +59,6 @@ msgid "https://www.adeept.com/"
 msgstr ""
 
 #: ../../source/about-adeept/contact.rst:22
-msgid ""
-"We reply within one working day (Monday to Friday, excluding public holidays). Messages sent on Saturday and Sunday "
-"are answered on the next working day."
+msgid "We reply within one working day (Monday to Friday, excluding public holidays). Messages sent on Saturday and Sunday are answered on the next working day."
 msgstr "我们在一个工作日内回复（周一至周五，法定节假日除外）。周六、周日发来的消息顺延至下一个工作日答复。"
 

@@ -1,33 +1,28 @@
-# SOME DESCRIPTIVE TITLE.
-# Copyright (C) 2014-2026, Adeept.com All Rights Reserved.
-# This file is distributed under the same license as the Adeept Docs
-# package.
-# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
-#
-#, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: Adeept Docs v1.0.0\n"
+"Project-Id-Version: adeept-tutorial\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-24 16:52+0800\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language: zh_CN\n"
-"Language-Team: zh_CN <LL@li.org>\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
+"POT-Creation-Date: 2026-12-25 06:23+0000\n"
+"PO-Revision-Date: 2026-12-25 06:48\n"
+"Last-Translator: \n"
+"Language-Team: Chinese Simplified\n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=utf-8\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.19.0\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Crowdin-Project: adeept-tutorial\n"
+"X-Crowdin-Project-ID: 965423\n"
+"X-Crowdin-Language: zh-CN\n"
+"X-Crowdin-File: /docs/build/i18n-source/about-adeept/about.po\n"
+"X-Crowdin-File-ID: 11\n"
+"Language: zh_CN\n"
 
 #: ../../source/about-adeept/about.rst:3
 msgid "About Adeept"
 msgstr "关于 Adeept"
 
 #: ../../source/about-adeept/about.rst:5
-msgid ""
-"Adeept designs and manufactures open-source learning kits and robotics kits for Raspberry Pi, Arduino and single-"
-"board computers."
+msgid "Adeept designs and manufactures open-source learning kits and robotics kits for Raspberry Pi, Arduino and single-board computers."
 msgstr "Adeept 设计并制造面向树莓派、Arduino 与各类单板计算机的开源学习套件和机器人套件。"
 
 #: ../../source/about-adeept/about.rst:9
@@ -51,15 +46,11 @@ msgid "How the documentation is organised"
 msgstr "文档是如何组织的"
 
 #: ../../source/about-adeept/about.rst:19
-msgid ""
-"This site is the top-level project. It holds the navigation, the SKU index and the support pages only. Every product "
-"tutorial is a **separate documentation project**, published independently — updating one kit never touches another."
+msgid "This site is the top-level project. It holds the navigation, the SKU index and the support pages only. Every product tutorial is a **separate documentation project**, published independently — updating one kit never touches another."
 msgstr "本站是顶层项目，只放导航、SKU 索引与支持页面。每个产品教程都是 **独立的文档项目**，单独发布——更新一个套件永远不会影响到另一个。"
 
 #: ../../source/about-adeept/about.rst:23
-msgid ""
-"Adding a kit means: publish its tutorial project, then add one row to :ref:`products_by_sku` and one row to the "
-"matching series page."
+msgid "Adding a kit means: publish its tutorial project, then add one row to :ref:`products_by_sku` and one row to the matching series page."
 msgstr "新增一个套件的做法：发布它的教程项目，然后在 :ref:`products_by_sku` 中加一行，并在对应系列页面加一行。"
 
 #: ../../source/about-adeept/about.rst:27
@@ -67,8 +58,6 @@ msgid "License and reuse"
 msgstr "许可与复用"
 
 #: ../../source/about-adeept/about.rst:29
-msgid ""
-"Tutorial text and example code are released for use with the kit they belong to. Redistribution of the full package "
-"requires written permission."
+msgid "Tutorial text and example code are released for use with the kit they belong to. Redistribution of the full package requires written permission."
 msgstr "教程正文与示例代码允许在其所属套件范围内使用。整包再分发需获得书面许可。"
 

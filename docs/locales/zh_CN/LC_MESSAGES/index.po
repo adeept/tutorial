@@ -1,24 +1,21 @@
-# SOME DESCRIPTIVE TITLE.
-# Copyright (C) 2014-2026, Adeept.com All Rights Reserved.
-# This file is distributed under the same license as the Adeept Docs
-# package.
-# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
-#
-#, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: Adeept Docs v1.0.0\n"
+"Project-Id-Version: adeept-tutorial\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-25 09:53+0800\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language: zh_CN\n"
-"Language-Team: zh_CN <LL@li.org>\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
+"POT-Creation-Date: 2026-12-25 06:23+0000\n"
+"PO-Revision-Date: 2026-12-25 06:48\n"
+"Last-Translator: \n"
+"Language-Team: Chinese Simplified\n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=utf-8\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.19.0\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Crowdin-Project: adeept-tutorial\n"
+"X-Crowdin-Project-ID: 965423\n"
+"X-Crowdin-Language: zh-CN\n"
+"X-Crowdin-File: /docs/build/i18n-source/index.po\n"
+"X-Crowdin-File-ID: 19\n"
+"Language: zh_CN\n"
 
 #: ../../source/index.rst:29
 msgid "Products"
@@ -53,9 +50,7 @@ msgid "Click on the link below to obtain your product tutorial."
 msgstr "点击下方链接获取您的产品教程。"
 
 #: ../../source/index.rst:17
-msgid ""
-":ref:`Select by SKU (the ADR / ADA No. on the product box) "
-"<products_by_sku>`"
+msgid ":ref:`Select by SKU (the ADR / ADA No. on the product box) <products_by_sku>`"
 msgstr ":ref:`按 SKU 选择（产品包装上的 ADR / ADA 编号） <products_by_sku>`"
 
 #: ../../source/index.rst:19
