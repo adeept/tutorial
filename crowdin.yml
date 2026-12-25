@@ -6,8 +6,11 @@
 #                 %original_file_name% placeholder)
 #   translation  the catalogues Sphinx reads: locales/<lang>/LC_MESSAGES/*.po
 #
-# %locale_with_underscore% gives zh_CN / fr / de / ru, i.e. exactly the
-# directory names Sphinx expects, so no languages_mapping is needed.
+# %two_letters_code% gives de / fr / ru / zh, and the languages_mapping below
+# turns Chinese into zh_CN — exactly the directory names conf.py LANGUAGES
+# expects. Do not switch back to %locale_with_underscore%: it expands to
+# de_DE / fr_FR / ru_RU, which Sphinx never reads, so translations would land
+# in dead directories.
 #
 # Credentials stay in the environment, never in this file:
 #   CROWDIN_PROJECT_ID       numeric id, Crowdin project > Tools > API
@@ -22,6 +25,11 @@
 "files": [
   {
     "source": "/docs/build/i18n-source/**/*.po",
-    "translation": "/docs/locales/%locale_with_underscore%/LC_MESSAGES/**/%original_file_name%"
+    "translation": "/docs/locales/%two_letters_code%/LC_MESSAGES/**/%original_file_name%",
+    "languages_mapping": {
+      "two_letters_code": {
+        "zh-CN": "zh_CN"
+      }
+    }
   }
 ]

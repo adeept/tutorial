@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Adeept Docs v1.0.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-24 16:52+0800\n"
+"POT-Creation-Date: 2026-12-25 15:19+0800\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: de\n"
@@ -20,154 +20,170 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.19.0\n"
 
-#: ../../source/about-adeept/tutorial.rst:5
+#: ../../source/about-adeept/tutorial.rst:7
 msgid "Tutorial & Materials Download"
 msgstr ""
 
-#: ../../source/about-adeept/tutorial.rst:7
+#: ../../source/about-adeept/tutorial.rst:9
 msgid ""
 "Every Adeept kit ships with two things online: an **online tutorial** "
 "(this site) and a **download package** (code, PDF tutorial, datasheets, "
 "tools)."
 msgstr ""
 
-#: ../../source/about-adeept/tutorial.rst:11
+#: ../../source/about-adeept/tutorial.rst:13
 msgid "What is in the download package"
 msgstr ""
 
-#: ../../source/about-adeept/tutorial.rst:19
+#: ../../source/about-adeept/tutorial.rst:21
 msgid "Folder"
 msgstr ""
 
-#: ../../source/about-adeept/tutorial.rst:20
+#: ../../source/about-adeept/tutorial.rst:22
 msgid "Contents"
 msgstr ""
 
-#: ../../source/about-adeept/tutorial.rst:21
+#: ../../source/about-adeept/tutorial.rst:23
 msgid "``Code/``"
 msgstr ""
 
-#: ../../source/about-adeept/tutorial.rst:22
+#: ../../source/about-adeept/tutorial.rst:24
 msgid "Example programs, ready to copy to the board or the Raspberry Pi"
 msgstr ""
 
-#: ../../source/about-adeept/tutorial.rst:23
+#: ../../source/about-adeept/tutorial.rst:25
 msgid "``Tutorial/``"
 msgstr ""
 
-#: ../../source/about-adeept/tutorial.rst:24
+#: ../../source/about-adeept/tutorial.rst:26
 msgid "The PDF version of the tutorial for this kit"
 msgstr ""
 
-#: ../../source/about-adeept/tutorial.rst:25
+#: ../../source/about-adeept/tutorial.rst:27
 msgid "``Datasheet/``"
 msgstr ""
 
-#: ../../source/about-adeept/tutorial.rst:26
+#: ../../source/about-adeept/tutorial.rst:28
 msgid "Component datasheets, pinouts and wiring diagrams"
 msgstr ""
 
-#: ../../source/about-adeept/tutorial.rst:27
+#: ../../source/about-adeept/tutorial.rst:29
 msgid "``Tools/``"
 msgstr ""
 
-#: ../../source/about-adeept/tutorial.rst:28
+#: ../../source/about-adeept/tutorial.rst:30
 msgid "Drivers, IDE packages and flashing tools used by the tutorials"
 msgstr ""
 
-#: ../../source/about-adeept/tutorial.rst:31
+#: ../../source/about-adeept/tutorial.rst:33
 msgid "Download links by SKU"
 msgstr ""
 
-#: ../../source/about-adeept/tutorial.rst:42
+#: ../../source/about-adeept/tutorial.rst:44
 msgid "SKU"
 msgstr ""
 
-#: ../../source/about-adeept/tutorial.rst:43
+#: ../../source/about-adeept/tutorial.rst:45
 msgid "Product"
 msgstr ""
 
-#: ../../source/about-adeept/tutorial.rst:44
+#: ../../source/about-adeept/tutorial.rst:46
 msgid "Download"
 msgstr ""
 
-#: ../../source/about-adeept/tutorial.rst:45
+#: ../../source/about-adeept/tutorial.rst:47
 msgid "**ADR015**"
 msgstr ""
 
-#: ../../source/about-adeept/tutorial.rst:46
+#: ../../source/about-adeept/tutorial.rst:48
 msgid "Adeept RaspClaws-Metal Hexapod Robot Kit"
 msgstr ""
 
-#: ../../source/about-adeept/tutorial.rst:47
+#: ../../source/about-adeept/tutorial.rst:49
 msgid "`Google Drive <https://drive.google.com/drive/folders/REPLACE_ADR015>`__"
 msgstr ""
 
-#: ../../source/about-adeept/tutorial.rst:48
+#: ../../source/about-adeept/tutorial.rst:50
 msgid "**ADR019**"
 msgstr ""
 
-#: ../../source/about-adeept/tutorial.rst:49
+#: ../../source/about-adeept/tutorial.rst:51
 msgid "Adeept PiCar-Pro V2.0 Smart Robot Car Kit"
 msgstr ""
 
-#: ../../source/about-adeept/tutorial.rst:50
+#: ../../source/about-adeept/tutorial.rst:52
 msgid "`Google Drive <https://drive.google.com/drive/folders/REPLACE_ADR019>`__"
 msgstr ""
 
-#: ../../source/about-adeept/tutorial.rst:51
+#: ../../source/about-adeept/tutorial.rst:53
 msgid "**ADA010**"
 msgstr ""
 
-#: ../../source/about-adeept/tutorial.rst:52
+#: ../../source/about-adeept/tutorial.rst:54
 msgid "Adeept Mega 2560 Starter Kit"
 msgstr ""
 
-#: ../../source/about-adeept/tutorial.rst:53
+#: ../../source/about-adeept/tutorial.rst:55
 msgid "`Google Drive <https://drive.google.com/drive/folders/REPLACE_ADA010>`__"
 msgstr ""
 
-#: ../../source/about-adeept/tutorial.rst:54
-msgid "**ADA031**"
-msgstr ""
-
-#: ../../source/about-adeept/tutorial.rst:55
-msgid "Adeept 4-DOF Robotic Arm Kit V4.0"
-msgstr ""
-
 #: ../../source/about-adeept/tutorial.rst:56
-msgid "`Google Drive <https://drive.google.com/drive/folders/REPLACE_ADA031>`__"
+msgid "**ADM133**"
+msgstr ""
+
+#: ../../source/about-adeept/tutorial.rst:57
+msgid "Adeept Robot HAT V3 Expansion Board for Raspberry Pi"
+msgstr ""
+
+#: ../../source/about-adeept/tutorial.rst:58
+msgid "`Google Drive <https://drive.google.com/drive/folders/REPLACE_ADM133>`__"
 msgstr ""
 
 #: ../../source/about-adeept/tutorial.rst:59
-msgid "Find your SKU"
+msgid "**ADA031**"
+msgstr ""
+
+#: ../../source/about-adeept/tutorial.rst:60
+msgid "Adeept 4-DOF Robotic Arm Kit V4.0"
 msgstr ""
 
 #: ../../source/about-adeept/tutorial.rst:61
+msgid "`Google Drive <https://drive.google.com/drive/folders/REPLACE_ADA031>`__"
+msgstr ""
+
+#: ../../source/about-adeept/tutorial.rst:64
+msgid "Find your SKU"
+msgstr ""
+
+#: ../../source/about-adeept/tutorial.rst:66
 msgid ""
 "The SKU is printed on the product box label and, on most kits, on the "
 "main board silkscreen. Two prefixes are used:"
 msgstr ""
 
-#: ../../source/about-adeept/tutorial.rst:64
+#: ../../source/about-adeept/tutorial.rst:69
 msgid "``ADRxxx`` — Raspberry Pi based robot kits"
 msgstr ""
 
-#: ../../source/about-adeept/tutorial.rst:65
+#: ../../source/about-adeept/tutorial.rst:70
+msgid "``ADMxxx`` — Raspberry Pi expansion boards and accessories"
+msgstr ""
+
+#: ../../source/about-adeept/tutorial.rst:71
 msgid "``ADAxxx`` — Arduino based kits"
 msgstr ""
 
-#: ../../source/about-adeept/tutorial.rst:67
+#: ../../source/about-adeept/tutorial.rst:73
 msgid ""
 "If the box label is missing, send a photo of the board to support and we "
 "will identify the kit for you."
 msgstr ""
 
-#: ../../source/about-adeept/tutorial.rst:71
+#: ../../source/about-adeept/tutorial.rst:77
 msgid "Keeping the download and the online tutorial in sync"
 msgstr ""
 
-#: ../../source/about-adeept/tutorial.rst:73
+#: ../../source/about-adeept/tutorial.rst:79
 msgid ""
 "The online tutorial and the PDF in the download package are generated "
 "from the same sources. If you find a mistake online, verify it against "

@@ -53,6 +53,9 @@ Download links by SKU
    * -  **ADA010**
      -  Adeept Mega 2560 Starter Kit
      -  `Google Drive <https://drive.google.com/drive/folders/REPLACE_ADA010>`__
+   * -  **ADM133**
+     -  Adeept Robot HAT V3 Expansion Board for Raspberry Pi
+     -  `Google Drive <https://drive.google.com/drive/folders/REPLACE_ADM133>`__
    * -  **ADA031**
      -  Adeept 4-DOF Robotic Arm Kit V4.0
      -  `Google Drive <https://drive.google.com/drive/folders/REPLACE_ADA031>`__
@@ -64,6 +67,7 @@ The SKU is printed on the product box label and, on most kits, on the main
 board silkscreen. Two prefixes are used:
 
 * ``ADRxxx`` — Raspberry Pi based robot kits
+* ``ADMxxx`` — Raspberry Pi expansion boards and accessories
 * ``ADAxxx`` — Arduino based kits
 
 If the box label is missing, send a photo of the board to support and we will

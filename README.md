@@ -103,14 +103,25 @@ Brand colours live in `docs/source/_static/css/custom.css` under `:root`
 
 ## Adding a product
 
-1. Publish the product tutorial as its own project, slug = lower-case SKU
-   (`ADR019` → `adr019`).
-2. Add one row to `products/by_sku.rst`.
-3. Add one row + image substitution to the matching category of the series page
+1. Build and publish the product tutorial as its own Read the Docs project,
+   slug = lower-case SKU (`ADR019` → `adr019`), and make sure it has built at
+   least once.
+2. Attach that project on Read the Docs: main project → **Admin → Subprojects →
+   Add subproject**. This is what makes `docs.adeept.com/projects/<sku>/`
+   resolve; the entry links 404 until the subproject exists and has a build.
+   Subproject builds never trigger a main-project rebuild, and the reverse.
+   For a translated tutorial, add the language to that subproject as well.
+3. Append `(SKU, short label)` to `conf.py` → `TUTORIALS` (sidebar "Tutorial").
+4. Add one row to `products/by_sku.rst`.
+5. Add one row + image substitution to the matching category of the series page
    (`raspberry-pi.rst` / `arduino.rst` / `esp32.rst`, or a new series file
    included from `products/products.rst`). Replace the `*Coming soon*`
    placeholder row when the category gets its first product.
-4. Drop the photo at `_static/products/<series>/<SKU>.MAIN.png`.
+6. Drop the photo at `_static/products/<series>/<SKU>.MAIN.png`.
+7. Add the download folder row to `about-adeept/tutorial.rst`, plus a prefix
+   bullet if the SKU uses a new one (`ADRxxx` / `ADMxxx` / `ADAxxx`).
+
+Steps 3–7 need a main-project rebuild; step 1–2 are Read the Docs settings.
 
 ## Configuration to review before publishing
 
