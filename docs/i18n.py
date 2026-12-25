@@ -142,11 +142,11 @@ def cmd_push(args) -> None:
 
 def cmd_pull(args) -> None:
     require_env()
-    # Untranslated strings/files are left alone: an empty msgstr keeps the
-    # English fallback, while copying English into fr/de/ru would look
-    # "100% translated" and freeze stale text.
-    run([crowdin_bin(), 'download',
-         '--skip-untranslated-strings', '--skip-untranslated-files'])
+    # Only one of the two skip flags is allowed (the CLI rejects both), and
+    # skipping untranslated *strings* is the useful one: without it Crowdin
+    # fills untranslated entries with the English source, so fr/de/ru would
+    # look 100% translated and freeze stale English in the catalogues.
+    run([crowdin_bin(), 'download', '--skip-untranslated-strings'])
     if not args.no_build:
         run([sys.executable, str(DOCS / 'build_all.py')])
 
