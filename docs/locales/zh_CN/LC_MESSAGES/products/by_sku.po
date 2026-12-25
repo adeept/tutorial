@@ -1,38 +1,33 @@
-# SOME DESCRIPTIVE TITLE.
-# Copyright (C) 2014-2026, Adeept.com All Rights Reserved.
-# This file is distributed under the same license as the Adeept Docs
-# package.
-# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
-#
-#, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: Adeept Docs v1.0.0\n"
+"Project-Id-Version: adeept-tutorial\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-24 16:52+0800\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language: zh_CN\n"
-"Language-Team: zh_CN <LL@li.org>\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
+"POT-Creation-Date: 2026-12-25 06:23+0000\n"
+"PO-Revision-Date: 2026-12-25 06:48\n"
+"Last-Translator: \n"
+"Language-Team: Chinese Simplified\n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=utf-8\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.19.0\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Crowdin-Project: adeept-tutorial\n"
+"X-Crowdin-Project-ID: 965423\n"
+"X-Crowdin-Language: zh-CN\n"
+"X-Crowdin-File: /docs/build/i18n-source/products/by_sku.po\n"
+"X-Crowdin-File-ID: 25\n"
+"Language: zh_CN\n"
 
 #: ../../source/products/by_sku.rst:5
 msgid "By SKU"
 msgstr "按 SKU"
 
 #: ../../source/products/by_sku.rst:7
-msgid ""
-"Find the number printed on the product box or on the board silkscreen (for example ``ADR019``), then follow the "
-"matching row."
+msgid "Find the number printed on the product box or on the board silkscreen (for example ``ADR019``), then follow the matching row."
 msgstr "在产品包装盒或主板丝印上找到编号（例如 ``ADR019``），再看表格里对应的一行。"
 
 #: ../../source/products/by_sku.rst:17
 msgid "SKU"
-msgstr "SKU"
+msgstr ""
 
 #: ../../source/products/by_sku.rst:18
 msgid "Product"
@@ -58,7 +53,8 @@ msgstr ""
 msgid "Adeept RaspClaws-Metal Hexapod Robot Kit"
 msgstr "Adeept RaspClaws-Metal 六足机器人套件"
 
-#: ../../source/products/by_sku.rst:25 ../../source/products/by_sku.rst:31
+#: ../../source/products/by_sku.rst:25
+#: ../../source/products/by_sku.rst:31
 msgid "Raspberry Pi"
 msgstr "树莓派"
 
@@ -66,7 +62,9 @@ msgstr "树莓派"
 msgid ":Adeept:`Open <adr015>`"
 msgstr ":Adeept:`打开 <adr015>`"
 
-#: ../../source/products/by_sku.rst:27 ../../source/products/by_sku.rst:33 ../../source/products/by_sku.rst:39
+#: ../../source/products/by_sku.rst:27
+#: ../../source/products/by_sku.rst:33
+#: ../../source/products/by_sku.rst:39
 #: ../../source/products/by_sku.rst:45
 msgid ":ref:`Get <materials_download>`"
 msgstr ":ref:`获取 <materials_download>`"
@@ -91,9 +89,10 @@ msgstr ""
 msgid "Adeept Mega 2560 Starter Kit"
 msgstr "Adeept Mega 2560 入门套件"
 
-#: ../../source/products/by_sku.rst:37 ../../source/products/by_sku.rst:43
+#: ../../source/products/by_sku.rst:37
+#: ../../source/products/by_sku.rst:43
 msgid "Arduino"
-msgstr "Arduino"
+msgstr ""
 
 #: ../../source/products/by_sku.rst:38
 msgid ":Adeept:`Open <ada010>`"
@@ -112,8 +111,6 @@ msgid ":Adeept:`Open <ada031>`"
 msgstr ":Adeept:`打开 <ada031>`"
 
 #: ../../source/products/by_sku.rst:49
-msgid ""
-"Each tutorial link opens a separate documentation project (``/projects/<sku>/``). If a link reports *project not "
-"found*, the tutorial for that SKU has not been published yet — please contact support."
+msgid "Each tutorial link opens a separate documentation project (``/projects/<sku>/``). If a link reports *project not found*, the tutorial for that SKU has not been published yet — please contact support."
 msgstr "每个教程链接都会打开一个独立的文档项目（``/projects/<sku>/``）。如果提示 *project not found*，说明该 SKU 的教程尚未发布——请联系技术支持。"
 

@@ -1,24 +1,21 @@
-# SOME DESCRIPTIVE TITLE.
-# Copyright (C) 2014-2026, Adeept.com All Rights Reserved.
-# This file is distributed under the same license as the Adeept Docs
-# package.
-# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
-#
-#, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: Adeept Docs v1.0.0\n"
+"Project-Id-Version: adeept-tutorial\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-24 16:52+0800\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language: zh_CN\n"
-"Language-Team: zh_CN <LL@li.org>\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
+"POT-Creation-Date: 2026-12-25 06:23+0000\n"
+"PO-Revision-Date: 2026-12-25 06:48\n"
+"Last-Translator: \n"
+"Language-Team: Chinese Simplified\n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=utf-8\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.19.0\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Crowdin-Project: adeept-tutorial\n"
+"X-Crowdin-Project-ID: 965423\n"
+"X-Crowdin-Language: zh-CN\n"
+"X-Crowdin-File: /docs/build/i18n-source/about-adeept/support.po\n"
+"X-Crowdin-File-ID: 13\n"
+"Language: zh_CN\n"
 
 #: ../../source/about-adeept/support.rst:3
 msgid "Support"
@@ -37,9 +34,7 @@ msgid "Read the tutorial page of your kit (see :ref:`products_by_sku`)."
 msgstr "先读你所购套件的教程页面（见 :ref:`products_by_sku`）。"
 
 #: ../../source/about-adeept/support.rst:11
-msgid ""
-"Check that the power supply meets the requirement in the tutorial — most \"board does not boot\" and \"servo "
-"jitters\" reports come from an under-powered supply."
+msgid "Check that the power supply meets the requirement in the tutorial — most \"board does not boot\" and \"servo jitters\" reports come from an under-powered supply."
 msgstr "确认电源满足教程里的要求——大多数“板子起不来”和“舵机抖动”都来自供电不足。"
 
 #: ../../source/about-adeept/support.rst:14
