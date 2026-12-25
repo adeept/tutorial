@@ -28,7 +28,20 @@ DOCS_SITE_ROOT = 'https://docs.adeept.com/'
 DOCS_SITE_URL = DOCS_SITE_ROOT + 'en/latest/'
 # /projects/<sku>/en/latest/ — built from the site root, not from DOCS_SITE_URL,
 # which already contains en/latest/.
-PROJECTS_URL = DOCS_SITE_ROOT + 'projects/%s/en/latest/'
+# The language segment is Read the Docs' *URL* code, not Sphinx's locale name:
+# a project configured as zh_CN is served at /zh-cn/ and the underscore form
+# 301s, so every link built here uses the dash form.
+PROJECTS_URL = DOCS_SITE_ROOT + 'projects/%s/%s/latest/'
+
+
+def rtd_lang(language):
+    """Sphinx locale name ('zh_CN') -> Read the Docs URL code ('zh-cn')."""
+    return (language or 'en').replace('_', '-').lower()
+
+
+def project_url(sku, language):
+    """Public URL of one product tutorial project, in one language."""
+    return PROJECTS_URL % (sku.lower(), rtd_lang(language))
 
 # Sidebar "Tutorial" entries: (SKU, short label). The label stays one word so
 # every menu line fits on one row — the SKU is what customers read on the box.
@@ -158,13 +171,19 @@ html_js_files = [
 ]
 
 # -- Cross-project linking ---------------------------------------------------
-# :Adeept:`ADR019 <adr019>` renders as a link to PROJECTS_URL % "adr019".
+# :Adeept:`ADR019 <adr019>` renders as a link inside the current language's
+# project namespace. The language is only known once `-D language=...` has been
+# applied (Read the Docs passes it for a translation project), so the URL
+# pattern is rewritten on config-inited instead of being fixed here.
 
-extlinks = {
-    "Adeept": (
-        PROJECTS_URL, None
+extlinks = {}
+
+
+def set_extlinks(app, config):
+    config.extlinks["Adeept"] = (
+        DOCS_SITE_ROOT + 'projects/%s/' + rtd_lang(config.language) + '/latest/',
+        None,
     )
-}
 
 html_baseurl = os.environ.get("READTHEDOCS_CANONICAL_URL", "/")
 
@@ -207,7 +226,7 @@ def inject_site_data(app, pagename, templatename, context, doctree):
             {
                 'sku': sku,
                 'label': label,
-                'href': PROJECTS_URL % sku.lower(),
+                'href': project_url(sku, app.config.language),
             }
             for sku, label in TUTORIALS
         ],
@@ -216,4 +235,5 @@ def inject_site_data(app, pagename, templatename, context, doctree):
 
 def setup(app):
     app.add_role("combo", combined_class_role)
+    app.connect('config-inited', set_extlinks)
     app.connect('html-page-context', inject_site_data)

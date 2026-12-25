@@ -200,7 +200,7 @@
             { href: 'https://docs.adeept.com/{lang}/latest/about-adeept/tutorial.html', icon: 'fa-download', key: 'ctrl.materials' },
             { href: 'https://www.adeept.com/', icon: 'fa-globe', key: 'ctrl.website' },
             { href: 'mailto:support@adeept.com', icon: 'fa-envelope', key: 'ctrl.support' },
-            { href: 'https://www.youtube.com/@Adeept', icon: 'fa-youtube-play', key: 'ctrl.youtube' }
+            { href: 'https://www.youtube.com/@Adeept-Official', icon: 'fa-youtube-play', key: 'ctrl.youtube' }
         ],
 
         notice: {
