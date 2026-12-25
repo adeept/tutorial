@@ -22,50 +22,43 @@ msgstr ""
 
 #: ../../source/products/raspberry-pi.rst:2
 msgid "Expansion Boards"
-msgstr ""
+msgstr "扩展板"
 
-#: ../../source/products/raspberry-pi.rst:11
-#: ../../source/products/raspberry-pi.rst:29
-#: ../../source/products/raspberry-pi.rst:47
-#: ../../source/products/raspberry-pi.rst:65
+#: ../../source/products/raspberry-pi.rst:11 ../../source/products/raspberry-pi.rst:29
+#: ../../source/products/raspberry-pi.rst:47 ../../source/products/raspberry-pi.rst:65
 msgid "Image"
-msgstr ""
+msgstr "图片"
 
-#: ../../source/products/raspberry-pi.rst:12
-#: ../../source/products/raspberry-pi.rst:30
-#: ../../source/products/raspberry-pi.rst:48
-#: ../../source/products/raspberry-pi.rst:66
+#: ../../source/products/raspberry-pi.rst:12 ../../source/products/raspberry-pi.rst:30
+#: ../../source/products/raspberry-pi.rst:48 ../../source/products/raspberry-pi.rst:66
 msgid "SKU"
-msgstr ""
+msgstr "SKU"
 
-#: ../../source/products/raspberry-pi.rst:13
-#: ../../source/products/raspberry-pi.rst:31
-#: ../../source/products/raspberry-pi.rst:49
-#: ../../source/products/raspberry-pi.rst:67
+#: ../../source/products/raspberry-pi.rst:13 ../../source/products/raspberry-pi.rst:31
+#: ../../source/products/raspberry-pi.rst:49 ../../source/products/raspberry-pi.rst:67
 msgid "Name"
-msgstr ""
+msgstr "名称"
 
 #: ../../source/products/raspberry-pi.rst:80
 msgid "RPI_PLACEHOLDER"
 msgstr ""
 
-#: ../../source/products/raspberry-pi.rst:17
-#: ../../source/products/raspberry-pi.rst:35
+#: ../../source/products/raspberry-pi.rst:17 ../../source/products/raspberry-pi.rst:35
 #: ../../source/products/raspberry-pi.rst:53
 msgid "*Coming soon*"
-msgstr ""
+msgstr "*即将上线*"
 
 #: ../../source/products/raspberry-pi.rst:20
 msgid "Control Boards & Modules"
-msgstr ""
+msgstr "控制板与模块"
 
 #: ../../source/products/raspberry-pi.rst:38
 msgid "Learning Kits"
-msgstr ""
+msgstr "学习套件"
 
 #: ../../source/products/raspberry-pi.rst:56
 msgid "Robots"
-msgstr ""
+msgstr "机器人"
 
 #: ../../source/products/raspberry-pi.rst:82
 msgid "ADR019.MAIN"
@@ -73,7 +66,7 @@ msgstr ""
 
 #: ../../source/products/raspberry-pi.rst:71
 msgid "**Adeept PiCar-Pro V2.0 Smart Robot Car Kit**"
-msgstr ""
+msgstr "**Adeept PiCar-Pro V2.0 智能小车套件**"
 
 #: ../../source/products/raspberry-pi.rst:84
 msgid "ADR015.MAIN"
@@ -81,7 +74,7 @@ msgstr ""
 
 #: ../../source/products/raspberry-pi.rst:75
 msgid "**Adeept RaspClaws-Metal Hexapod Robot Kit**"
-msgstr ""
+msgstr "**Adeept RaspClaws-Metal 六足机器人套件**"
 
 #~ msgid "Robot Kits"
 #~ msgstr ""

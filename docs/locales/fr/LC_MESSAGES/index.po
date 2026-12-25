@@ -9,23 +9,23 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Adeept Docs v1.0.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-24 16:52+0800\n"
+"POT-Creation-Date: 2026-12-25 09:53+0800\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: fr\n"
 "Language-Team: fr <LL@li.org>\n"
-"Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : n != 0 && n % 1000000 == 0 ? "
-"1 : 2;\n"
+"Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : n != 0 && n % "
+"1000000 == 0 ? 1 : 2;\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.19.0\n"
 
-#: ../../source/index.rst:37
+#: ../../source/index.rst:29
 msgid "Products"
 msgstr "Produits"
 
-#: ../../source/index.rst:46
+#: ../../source/index.rst:38
 msgid "About Adeept"
 msgstr "À propos d’Adeept"
 
@@ -54,8 +54,12 @@ msgid "Click on the link below to obtain your product tutorial."
 msgstr "Cliquez sur le lien ci-dessous pour obtenir le tutoriel de votre produit."
 
 #: ../../source/index.rst:17
-msgid ":ref:`Select by SKU (the ADR / ADA No. on the product box) <products_by_sku>`"
-msgstr ":ref:`Choisir par SKU (le numéro ADR / ADA sur la boîte du produit) <products_by_sku>`"
+msgid ""
+":ref:`Select by SKU (the ADR / ADA No. on the product box) "
+"<products_by_sku>`"
+msgstr ""
+":ref:`Choisir par SKU (le numéro ADR / ADA sur la boîte du produit) "
+"<products_by_sku>`"
 
 #: ../../source/index.rst:19
 msgid ":ref:`Browse by Series <products>`"
@@ -80,24 +84,4 @@ msgstr "Contactez-nous via : support@adeept.com"
 #: ../../source/index.rst:27
 msgid "We are responsible for our products."
 msgstr "Nous assumons la responsabilité de nos produits."
-
-#: ../../source/index.rst:30
-msgid ":red:`製品品質の問題`"
-msgstr ""
-
-#: ../../source/index.rst:31
-msgid ":red:`テクニカルサポート`"
-msgstr ""
-
-#: ../../source/index.rst:32
-msgid ":red:`その他の質問 / サポート`"
-msgstr ""
-
-#: ../../source/index.rst:34
-msgid "お問い合わせは support@adeept.com までお願いします。"
-msgstr ""
-
-#: ../../source/index.rst:35
-msgid "当社は自社製品に対して責任を負います。"
-msgstr ""
 

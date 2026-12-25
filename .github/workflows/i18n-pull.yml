@@ -1,0 +1,73 @@
+name: i18n pull
+
+# Pull the latest translations from Crowdin, check them, commit to main and let
+# Read the Docs pick the commit up through its normal push webhook.
+#
+# Trigger it by pushing a tag:
+#   git tag i18n-2026-12-25 && git push origin i18n-2026-12-25
+# or from the Actions tab (Run workflow). Uploading sources stays a local step:
+#   python docs/i18n.py push
+#
+# Requires repository secrets (Settings -> Secrets and variables -> Actions):
+#   CROWDIN_PROJECT_ID       project > Tools > API
+#   CROWDIN_PERSONAL_TOKEN   https://crowdin.com/settings#api-key
+# Fork pull requests never receive secrets, so the token is safe here.
+
+on:
+  push:
+    tags:
+      - 'i18n-*'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: i18n-pull
+  cancel-in-progress: false
+
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      # Downloads into the working tree only; the commit below is ours, so a
+      # broken catalogue never reaches main.
+      - name: Download translations
+        uses: crowdin/github-action@v3
+        with:
+          upload_sources: false
+          upload_translations: false
+          download_translations: true
+          skip_untranslated_strings: true
+          skip_untranslated_files: true
+          push_translations: false
+          create_pull_request: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CROWDIN_PROJECT_ID: ${{ secrets.CROWDIN_PROJECT_ID }}
+          CROWDIN_PERSONAL_TOKEN: ${{ secrets.CROWDIN_PERSONAL_TOKEN }}
+
+      - name: Check .po syntax
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq gettext
+          find docs/locales -name '*.po' -print0 | xargs -0 -n1 msgfmt -c -o /dev/null
+          echo "all .po files parse cleanly"
+
+      - name: Commit and push
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A docs/locales
+          if git diff --cached --quiet; then
+            echo "No translation changes, nothing to commit."
+            exit 0
+          fi
+          git diff --cached --stat
+          git commit -m "i18n: pull translations from Crowdin (${GITHUB_REF_NAME})"
+          git push origin HEAD:main

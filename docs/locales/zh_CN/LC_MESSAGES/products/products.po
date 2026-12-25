@@ -22,78 +22,64 @@ msgstr ""
 
 #: ../../source/products/products.rst:5
 msgid "By Series"
-msgstr ""
+msgstr "按系列"
 
 #: ../../source/products/products.rst:7
 msgid ""
-"Adeept products are grouped by the controller family they build on, and "
-"inside each family by product type. Every product links to its own "
-"tutorial project, published at ``/projects/<sku>/`` on this site."
-msgstr ""
+"Adeept products are grouped by the controller family they build on, and inside each family by product type. Every "
+"product links to its own tutorial project, published at ``/projects/<sku>/`` on this site."
+msgstr "Adeept 产品按所用控制器系列分组，系列内部再按产品类型划分。每个产品都链接到自己的教程项目，发布在本站的 ``/projects/<sku>/`` 下。"
 
 #: ../../source/products/products.rst:12
 msgid "Raspberry Pi Series"
-msgstr ""
+msgstr "树莓派系列"
 
 #: ../../source/products/esp32.rst:20 ../../source/products/raspberry-pi.rst:2
 msgid "Expansion Boards"
-msgstr ""
+msgstr "扩展板"
 
-#: ../../source/products/arduino.rst:11 ../../source/products/arduino.rst:29
-#: ../../source/products/arduino.rst:47 ../../source/products/esp32.rst:11
-#: ../../source/products/esp32.rst:29 ../../source/products/esp32.rst:47
-#: ../../source/products/esp32.rst:65 ../../source/products/raspberry-pi.rst:11
-#: ../../source/products/raspberry-pi.rst:29
-#: ../../source/products/raspberry-pi.rst:47
-#: ../../source/products/raspberry-pi.rst:65
+#: ../../source/products/arduino.rst:11 ../../source/products/arduino.rst:29 ../../source/products/arduino.rst:47
+#: ../../source/products/esp32.rst:11 ../../source/products/esp32.rst:29 ../../source/products/esp32.rst:47
+#: ../../source/products/esp32.rst:65 ../../source/products/raspberry-pi.rst:11 ../../source/products/raspberry-pi.rst:29
+#: ../../source/products/raspberry-pi.rst:47 ../../source/products/raspberry-pi.rst:65
 msgid "Image"
-msgstr ""
+msgstr "图片"
 
-#: ../../source/products/arduino.rst:12 ../../source/products/arduino.rst:30
-#: ../../source/products/arduino.rst:48 ../../source/products/esp32.rst:12
-#: ../../source/products/esp32.rst:30 ../../source/products/esp32.rst:48
-#: ../../source/products/esp32.rst:66 ../../source/products/raspberry-pi.rst:12
-#: ../../source/products/raspberry-pi.rst:30
-#: ../../source/products/raspberry-pi.rst:48
-#: ../../source/products/raspberry-pi.rst:66
+#: ../../source/products/arduino.rst:12 ../../source/products/arduino.rst:30 ../../source/products/arduino.rst:48
+#: ../../source/products/esp32.rst:12 ../../source/products/esp32.rst:30 ../../source/products/esp32.rst:48
+#: ../../source/products/esp32.rst:66 ../../source/products/raspberry-pi.rst:12 ../../source/products/raspberry-pi.rst:30
+#: ../../source/products/raspberry-pi.rst:48 ../../source/products/raspberry-pi.rst:66
 msgid "SKU"
-msgstr ""
+msgstr "SKU"
 
-#: ../../source/products/arduino.rst:13 ../../source/products/arduino.rst:31
-#: ../../source/products/arduino.rst:49 ../../source/products/esp32.rst:13
-#: ../../source/products/esp32.rst:31 ../../source/products/esp32.rst:49
-#: ../../source/products/esp32.rst:67 ../../source/products/raspberry-pi.rst:13
-#: ../../source/products/raspberry-pi.rst:31
-#: ../../source/products/raspberry-pi.rst:49
-#: ../../source/products/raspberry-pi.rst:67
+#: ../../source/products/arduino.rst:13 ../../source/products/arduino.rst:31 ../../source/products/arduino.rst:49
+#: ../../source/products/esp32.rst:13 ../../source/products/esp32.rst:31 ../../source/products/esp32.rst:49
+#: ../../source/products/esp32.rst:67 ../../source/products/raspberry-pi.rst:13 ../../source/products/raspberry-pi.rst:31
+#: ../../source/products/raspberry-pi.rst:49 ../../source/products/raspberry-pi.rst:67
 msgid "Name"
-msgstr ""
+msgstr "名称"
 
 #: ../../source/products/raspberry-pi.rst:80
 msgid "RPI_PLACEHOLDER"
 msgstr ""
 
-#: ../../source/products/arduino.rst:17 ../../source/products/esp32.rst:17
-#: ../../source/products/esp32.rst:35 ../../source/products/esp32.rst:53
-#: ../../source/products/esp32.rst:71 ../../source/products/raspberry-pi.rst:17
-#: ../../source/products/raspberry-pi.rst:35
-#: ../../source/products/raspberry-pi.rst:53
+#: ../../source/products/arduino.rst:17 ../../source/products/esp32.rst:17 ../../source/products/esp32.rst:35
+#: ../../source/products/esp32.rst:53 ../../source/products/esp32.rst:71 ../../source/products/raspberry-pi.rst:17
+#: ../../source/products/raspberry-pi.rst:35 ../../source/products/raspberry-pi.rst:53
 msgid "*Coming soon*"
-msgstr ""
+msgstr "*即将上线*"
 
 #: ../../source/products/raspberry-pi.rst:20
 msgid "Control Boards & Modules"
-msgstr ""
+msgstr "控制板与模块"
 
-#: ../../source/products/arduino.rst:38 ../../source/products/esp32.rst:56
-#: ../../source/products/raspberry-pi.rst:38
+#: ../../source/products/arduino.rst:38 ../../source/products/esp32.rst:56 ../../source/products/raspberry-pi.rst:38
 msgid "Learning Kits"
-msgstr ""
+msgstr "学习套件"
 
-#: ../../source/products/arduino.rst:20 ../../source/products/esp32.rst:38
-#: ../../source/products/raspberry-pi.rst:56
+#: ../../source/products/arduino.rst:20 ../../source/products/esp32.rst:38 ../../source/products/raspberry-pi.rst:56
 msgid "Robots"
-msgstr ""
+msgstr "机器人"
 
 #: ../../source/products/raspberry-pi.rst:82
 msgid "ADR019.MAIN"
@@ -101,7 +87,7 @@ msgstr ""
 
 #: ../../source/products/raspberry-pi.rst:71
 msgid "**Adeept PiCar-Pro V2.0 Smart Robot Car Kit**"
-msgstr ""
+msgstr "**Adeept PiCar-Pro V2.0 智能小车套件**"
 
 #: ../../source/products/raspberry-pi.rst:84
 msgid "ADR015.MAIN"
@@ -109,15 +95,15 @@ msgstr ""
 
 #: ../../source/products/raspberry-pi.rst:75
 msgid "**Adeept RaspClaws-Metal Hexapod Robot Kit**"
-msgstr ""
+msgstr "**Adeept RaspClaws-Metal 六足机器人套件**"
 
 #: ../../source/products/products.rst:17
 msgid "Arduino Series"
-msgstr ""
+msgstr "Arduino 系列"
 
 #: ../../source/products/arduino.rst:2 ../../source/products/esp32.rst:2
 msgid "Control Boards"
-msgstr ""
+msgstr "控制板"
 
 #: ../../source/products/arduino.rst:58
 msgid "ARDUINO_PLACEHOLDER"
@@ -129,7 +115,7 @@ msgstr ""
 
 #: ../../source/products/arduino.rst:35
 msgid "**Adeept 4-DOF Robotic Arm Kit V4.0**"
-msgstr ""
+msgstr "**Adeept 四自由度机械臂套件 V4.0**"
 
 #: ../../source/products/arduino.rst:62
 msgid "ADA010.MAIN"
@@ -137,22 +123,20 @@ msgstr ""
 
 #: ../../source/products/arduino.rst:53
 msgid "**Adeept Mega 2560 Starter Kit**"
-msgstr ""
+msgstr "**Adeept Mega 2560 入门套件**"
 
 #: ../../source/products/products.rst:22
 msgid "ESP32 Series"
-msgstr ""
+msgstr "ESP32 系列"
 
 #: ../../source/products/esp32.rst:76
 msgid "ESP32_PLACEHOLDER"
 msgstr ""
 
 #~ msgid ""
-#~ "Adeept products are grouped by the "
-#~ "controller family they build on. Every"
-#~ " product links to its own tutorial"
-#~ " project, published at ``/projects/<sku>/`` "
-#~ "on this site."
+#~ "Adeept products are grouped by the controller family they "
+#~ "build on. Every product links to its own tutorial project,"
+#~ " published at ``/projects/<sku>/`` on this site."
 #~ msgstr ""
 
 #~ msgid "Robot Kits"

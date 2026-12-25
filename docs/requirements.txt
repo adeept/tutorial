@@ -6,5 +6,8 @@ sphinx-rtd-theme>=3.0,<4
 # not for a normal HTML build.
 sphinx-intl>=2.2
 
+# Crowdin round trip: the Crowdin CLI is a Java/native binary, not a wheel.
+# `python docs/i18n.py install-cli` (winget / brew / apt) puts `crowdin` on PATH.
+
 # Optional: page analytics. Uncomment here and in docs/source/conf.py.
 # sphinxcontrib-googleanalytics>=0.4

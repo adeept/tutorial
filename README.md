@@ -81,6 +81,8 @@ docs/
   locales/<lang>/LC_MESSAGES/*.po   # translated page text
   build_all.py           # build every locale
   serve.py               # local preview with a working language menu
+  i18n.py                # Crowdin round trip (push / pull / status / translate)
+crowdin.yml              # po -> Crowdin mapping (commit it, no secrets inside)
 ```
 
 
@@ -124,3 +126,6 @@ Brand colours live in `docs/source/_static/css/custom.css` under `:root`
 - `about-adeept/tutorial.rst` → every `REPLACE_...` download URL
 - `about-adeept/app.rst` → `REPLACE_ANDROID_PACKAGE`, `REPLACE_APPLE_APP_ID` and
   the two QR placeholders (page is live, store entries still to be filled in)
+- `crowdin.yml` → source / translation patterns. The project id and the API
+  token come from `CROWDIN_PROJECT_ID` / `CROWDIN_PERSONAL_TOKEN`, never from
+  the file.

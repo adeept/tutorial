@@ -22,41 +22,41 @@ msgstr ""
 
 #: ../../source/products/esp32.rst:2
 msgid "Control Boards"
-msgstr ""
+msgstr "控制板"
 
-#: ../../source/products/esp32.rst:11 ../../source/products/esp32.rst:29
-#: ../../source/products/esp32.rst:47 ../../source/products/esp32.rst:65
+#: ../../source/products/esp32.rst:11 ../../source/products/esp32.rst:29 ../../source/products/esp32.rst:47
+#: ../../source/products/esp32.rst:65
 msgid "Image"
-msgstr ""
+msgstr "图片"
 
-#: ../../source/products/esp32.rst:12 ../../source/products/esp32.rst:30
-#: ../../source/products/esp32.rst:48 ../../source/products/esp32.rst:66
+#: ../../source/products/esp32.rst:12 ../../source/products/esp32.rst:30 ../../source/products/esp32.rst:48
+#: ../../source/products/esp32.rst:66
 msgid "SKU"
-msgstr ""
+msgstr "SKU"
 
-#: ../../source/products/esp32.rst:13 ../../source/products/esp32.rst:31
-#: ../../source/products/esp32.rst:49 ../../source/products/esp32.rst:67
+#: ../../source/products/esp32.rst:13 ../../source/products/esp32.rst:31 ../../source/products/esp32.rst:49
+#: ../../source/products/esp32.rst:67
 msgid "Name"
-msgstr ""
+msgstr "名称"
 
 #: ../../source/products/esp32.rst:76
 msgid "ESP32_PLACEHOLDER"
 msgstr ""
 
-#: ../../source/products/esp32.rst:17 ../../source/products/esp32.rst:35
-#: ../../source/products/esp32.rst:53 ../../source/products/esp32.rst:71
+#: ../../source/products/esp32.rst:17 ../../source/products/esp32.rst:35 ../../source/products/esp32.rst:53
+#: ../../source/products/esp32.rst:71
 msgid "*Coming soon*"
-msgstr ""
+msgstr "*即将上线*"
 
 #: ../../source/products/esp32.rst:20
 msgid "Expansion Boards"
-msgstr ""
+msgstr "扩展板"
 
 #: ../../source/products/esp32.rst:38
 msgid "Robots"
-msgstr ""
+msgstr "机器人"
 
 #: ../../source/products/esp32.rst:56
 msgid "Learning Kits"
-msgstr ""
+msgstr "学习套件"
 

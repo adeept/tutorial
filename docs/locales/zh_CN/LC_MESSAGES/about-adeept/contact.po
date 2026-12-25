@@ -20,18 +20,17 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.19.0\n"
 
-#: ../../source/about-adeept/contact.rst:3
-#: ../../source/about-adeept/contact.rst:12
+#: ../../source/about-adeept/contact.rst:3 ../../source/about-adeept/contact.rst:12
 msgid "Contact"
-msgstr ""
+msgstr "联系我们"
 
 #: ../../source/about-adeept/contact.rst:11
 msgid "Purpose"
-msgstr ""
+msgstr "用途"
 
 #: ../../source/about-adeept/contact.rst:13
 msgid "Technical support"
-msgstr ""
+msgstr "技术支持"
 
 #: ../../source/about-adeept/contact.rst:14
 msgid "support@adeept.com"
@@ -39,7 +38,7 @@ msgstr ""
 
 #: ../../source/about-adeept/contact.rst:15
 msgid "Orders, shipping, returns"
-msgstr ""
+msgstr "订单、物流、退换货"
 
 #: ../../source/about-adeept/contact.rst:16
 msgid "service@adeept.com"
@@ -47,7 +46,7 @@ msgstr ""
 
 #: ../../source/about-adeept/contact.rst:17
 msgid "Business / distribution"
-msgstr ""
+msgstr "商务 / 代理分销"
 
 #: ../../source/about-adeept/contact.rst:18
 msgid "sales@adeept.com"
@@ -55,7 +54,7 @@ msgstr ""
 
 #: ../../source/about-adeept/contact.rst:19
 msgid "Website"
-msgstr ""
+msgstr "官网"
 
 #: ../../source/about-adeept/contact.rst:20
 msgid "https://www.adeept.com/"
@@ -63,8 +62,7 @@ msgstr ""
 
 #: ../../source/about-adeept/contact.rst:22
 msgid ""
-"We reply within one working day (Monday to Friday, excluding public "
-"holidays). Messages sent on Saturday and Sunday are answered on the next "
-"working day."
-msgstr ""
+"We reply within one working day (Monday to Friday, excluding public holidays). Messages sent on Saturday and Sunday "
+"are answered on the next working day."
+msgstr "我们在一个工作日内回复（周一至周五，法定节假日除外）。周六、周日发来的消息顺延至下一个工作日答复。"
 

@@ -1,0 +1,27 @@
+# Crowdin mapping for the Sphinx sources.
+#
+#   source       the .pot files written by `sphinx-build -b gettext`
+#                (docs/i18n.py mirrors them to docs/build/i18n-source/*.po,
+#                 because a pot -> po rename is not deterministic in the
+#                 %original_file_name% placeholder)
+#   translation  the catalogues Sphinx reads: locales/<lang>/LC_MESSAGES/*.po
+#
+# %locale_with_underscore% gives zh_CN / fr / de / ru, i.e. exactly the
+# directory names Sphinx expects, so no languages_mapping is needed.
+#
+# Credentials stay in the environment, never in this file:
+#   CROWDIN_PROJECT_ID       numeric id, Crowdin project > Tools > API
+#   CROWDIN_PERSONAL_TOKEN   crowdin.com/settings#api-key
+
+"project_id_env": "CROWDIN_PROJECT_ID"
+"api_token_env": "CROWDIN_PERSONAL_TOKEN"
+
+"base_path": "."
+"preserve_hierarchy": true
+
+"files": [
+  {
+    "source": "/docs/build/i18n-source/**/*.po",
+    "translation": "/docs/locales/%locale_with_underscore%/LC_MESSAGES/**/%original_file_name%"
+  }
+]

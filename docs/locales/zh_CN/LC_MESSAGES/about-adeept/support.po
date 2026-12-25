@@ -22,102 +22,99 @@ msgstr ""
 
 #: ../../source/about-adeept/support.rst:3
 msgid "Support"
-msgstr ""
+msgstr "技术支持"
 
 #: ../../source/about-adeept/support.rst:5
 msgid "We are responsible for our products."
-msgstr ""
+msgstr "我们对自己的产品负责。"
 
 #: ../../source/about-adeept/support.rst:8
 msgid "Before contacting us"
-msgstr ""
+msgstr "联系我们之前"
 
 #: ../../source/about-adeept/support.rst:10
 msgid "Read the tutorial page of your kit (see :ref:`products_by_sku`)."
-msgstr ""
+msgstr "先读你所购套件的教程页面（见 :ref:`products_by_sku`）。"
 
 #: ../../source/about-adeept/support.rst:11
 msgid ""
-"Check that the power supply meets the requirement in the tutorial — most "
-"\"board does not boot\" and \"servo jitters\" reports come from an under-"
-"powered supply."
-msgstr ""
+"Check that the power supply meets the requirement in the tutorial — most \"board does not boot\" and \"servo "
+"jitters\" reports come from an under-powered supply."
+msgstr "确认电源满足教程里的要求——大多数“板子起不来”和“舵机抖动”都来自供电不足。"
 
 #: ../../source/about-adeept/support.rst:14
-msgid ""
-"Re-download the code from the download package and run the first example "
-"again, to rule out a modified file."
-msgstr ""
+msgid "Re-download the code from the download package and run the first example again, to rule out a modified file."
+msgstr "从下载包里重新下载代码，再跑一遍第一个示例，以排除文件被改动。"
 
 #: ../../source/about-adeept/support.rst:18
 msgid "When you contact us"
-msgstr ""
+msgstr "联系我们时"
 
 #: ../../source/about-adeept/support.rst:20
 msgid "Please include:"
-msgstr ""
+msgstr "请提供："
 
 #: ../../source/about-adeept/support.rst:22
 msgid "SKU (for example ``ADR019``) and the order number"
-msgstr ""
+msgstr "SKU（例如 ``ADR019``）与订单号"
 
 #: ../../source/about-adeept/support.rst:23
 msgid "Raspberry Pi / Arduino model and OS or IDE version"
-msgstr ""
+msgstr "树莓派 / Arduino 型号，以及系统或 IDE 版本"
 
 #: ../../source/about-adeept/support.rst:24
 msgid "What you did, what you expected, what happened"
-msgstr ""
+msgstr "你做了什么、期望什么、实际发生了什么"
 
 #: ../../source/about-adeept/support.rst:25
 msgid "Photos of the wiring and, if a program fails, the complete error output"
-msgstr ""
+msgstr "接线照片；如果程序报错，附上完整的错误输出"
 
 #: ../../source/about-adeept/support.rst:28
 msgid "What we cover"
-msgstr ""
+msgstr "我们负责的范围"
 
 #: ../../source/about-adeept/support.rst:36
 msgid "Case"
-msgstr ""
+msgstr "情形"
 
 #: ../../source/about-adeept/support.rst:37
 msgid "What we do"
-msgstr ""
+msgstr "我们的处理"
 
 #: ../../source/about-adeept/support.rst:38
 msgid "Damaged or missing part"
-msgstr ""
+msgstr "零件损坏或缺失"
 
 #: ../../source/about-adeept/support.rst:39
 msgid "Replace it after confirming the order"
-msgstr ""
+msgstr "核实订单后补发"
 
 #: ../../source/about-adeept/support.rst:40
 msgid "Kit does not work as documented"
-msgstr ""
+msgstr "套件无法按文档正常工作"
 
 #: ../../source/about-adeept/support.rst:41
 msgid "Diagnose with you; fix the code or the tutorial when the fault is ours"
-msgstr ""
+msgstr "与你一起排查；属我方问题时修正代码或教程"
 
 #: ../../source/about-adeept/support.rst:42
 msgid "Tutorial unclear or wrong"
-msgstr ""
+msgstr "教程不清楚或有误"
 
 #: ../../source/about-adeept/support.rst:43
 msgid "Correct the online tutorial and the PDF"
-msgstr ""
+msgstr "更正在线教程与 PDF"
 
 #: ../../source/about-adeept/support.rst:44
 msgid "Out-of-warranty hardware fault"
-msgstr ""
+msgstr "过保硬件故障"
 
 #: ../../source/about-adeept/support.rst:45
 msgid "Offer a replacement part at cost"
-msgstr ""
+msgstr "按成本价提供替换件"
 
 #: ../../source/about-adeept/support.rst:47
 msgid "Contact: support@adeept.com — see :doc:`contact` for the response time."
-msgstr ""
+msgstr "联系方式：support@adeept.com——回复时效见 :doc:`contact`。"
 

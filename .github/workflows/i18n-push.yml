@@ -1,0 +1,60 @@
+name: i18n push
+
+# Upload the English sources (and, on the first run, the catalogues that are
+# already translated) to Crowdin. Run it from the Actions tab:
+#   Actions -> i18n push -> Run workflow
+# Tick `with_translations` the first time so the existing zh_CN text is not
+# thrown away; leave it off afterwards.
+#
+# No Crowdin CLI is installed here: the Sphinx half runs as a plain python
+# step, the upload is done by the official action.
+
+on:
+  workflow_dispatch:
+    inputs:
+      with_translations:
+        description: 'Also upload the translations already in docs/locales'
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: i18n-push
+  cancel-in-progress: false
+
+jobs:
+  push:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+
+      - name: Install docs dependencies
+        run: pip install -r docs/requirements.txt
+
+      # Writes docs/build/gettext/*.pot, mirrors them to
+      # docs/build/i18n-source/*.po and refreshes docs/locales/<lang>.
+      - name: Extract strings
+        run: python docs/i18n.py extract
+
+      - name: Upload to Crowdin
+        uses: crowdin/github-action@v3
+        with:
+          upload_sources: true
+          upload_translations: ${{ inputs.with_translations }}
+          download_translations: false
+          push_translations: false
+          create_pull_request: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CROWDIN_PROJECT_ID: ${{ secrets.CROWDIN_PROJECT_ID }}
+          CROWDIN_PERSONAL_TOKEN: ${{ secrets.CROWDIN_PERSONAL_TOKEN }}

@@ -22,22 +22,19 @@ msgstr ""
 
 #: ../../source/products/arduino.rst:2
 msgid "Control Boards"
-msgstr ""
+msgstr "控制板"
 
-#: ../../source/products/arduino.rst:11 ../../source/products/arduino.rst:29
-#: ../../source/products/arduino.rst:47
+#: ../../source/products/arduino.rst:11 ../../source/products/arduino.rst:29 ../../source/products/arduino.rst:47
 msgid "Image"
-msgstr ""
+msgstr "图片"
 
-#: ../../source/products/arduino.rst:12 ../../source/products/arduino.rst:30
-#: ../../source/products/arduino.rst:48
+#: ../../source/products/arduino.rst:12 ../../source/products/arduino.rst:30 ../../source/products/arduino.rst:48
 msgid "SKU"
-msgstr ""
+msgstr "SKU"
 
-#: ../../source/products/arduino.rst:13 ../../source/products/arduino.rst:31
-#: ../../source/products/arduino.rst:49
+#: ../../source/products/arduino.rst:13 ../../source/products/arduino.rst:31 ../../source/products/arduino.rst:49
 msgid "Name"
-msgstr ""
+msgstr "名称"
 
 #: ../../source/products/arduino.rst:58
 msgid "ARDUINO_PLACEHOLDER"
@@ -45,11 +42,11 @@ msgstr ""
 
 #: ../../source/products/arduino.rst:17
 msgid "*Coming soon*"
-msgstr ""
+msgstr "*即将上线*"
 
 #: ../../source/products/arduino.rst:20
 msgid "Robots"
-msgstr ""
+msgstr "机器人"
 
 #: ../../source/products/arduino.rst:60
 msgid "ADA031.MAIN"
@@ -57,11 +54,11 @@ msgstr ""
 
 #: ../../source/products/arduino.rst:35
 msgid "**Adeept 4-DOF Robotic Arm Kit V4.0**"
-msgstr ""
+msgstr "**Adeept 四自由度机械臂套件 V4.0**"
 
 #: ../../source/products/arduino.rst:38
 msgid "Learning Kits"
-msgstr ""
+msgstr "学习套件"
 
 #: ../../source/products/arduino.rst:62
 msgid "ADA010.MAIN"
@@ -69,7 +66,7 @@ msgstr ""
 
 #: ../../source/products/arduino.rst:53
 msgid "**Adeept Mega 2560 Starter Kit**"
-msgstr ""
+msgstr "**Adeept Mega 2560 入门套件**"
 
 #~ msgid "Robot Arms"
 #~ msgstr ""

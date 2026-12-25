@@ -22,43 +22,41 @@ msgstr ""
 
 #: ../../source/about-adeept/app.rst:5
 msgid "APP"
-msgstr ""
+msgstr "APP"
 
 #: ../../source/about-adeept/app.rst:7
 msgid ""
-"The mobile app connects a phone to the Wi-Fi enabled Adeept kits: driving"
-" and arm control, the camera view, and first-run network setup."
-msgstr ""
+"The mobile app connects a phone to the Wi-Fi enabled Adeept kits: driving and arm control, the camera view, and "
+"first-run network setup."
+msgstr "手机 APP 把手机连接到支持 Wi-Fi 的 Adeept 套件：行驶与机械臂控制、摄像头画面，以及首次配网。"
 
 #: ../../source/about-adeept/app.rst:11 ../../source/about-adeept/app.rst:24
 msgid "Download"
-msgstr ""
+msgstr "下载"
 
 #: ../../source/about-adeept/app.rst:23
 msgid "Platform"
-msgstr ""
+msgstr "平台"
 
 #: ../../source/about-adeept/app.rst:25
 msgid "QR code"
-msgstr ""
+msgstr "二维码"
 
 #: ../../source/about-adeept/app.rst:26
 msgid "**Android**"
-msgstr ""
+msgstr "**安卓**"
 
 #: ../../source/about-adeept/app.rst:27
-msgid ""
-"`Google Play "
-"<https://play.google.com/store/apps/details?id=REPLACE_ANDROID_PACKAGE>`__"
+msgid "`Google Play <https://play.google.com/store/apps/details?id=REPLACE_ANDROID_PACKAGE>`__"
 msgstr ""
 
 #: ../../source/about-adeept/app.rst:28 ../../source/about-adeept/app.rst:31
 msgid "*added with the release*"
-msgstr ""
+msgstr "*随版本发布补充*"
 
 #: ../../source/about-adeept/app.rst:29
 msgid "**iOS**"
-msgstr ""
+msgstr "**iOS**"
 
 #: ../../source/about-adeept/app.rst:30
 msgid "`App Store <https://apps.apple.com/app/idREPLACE_APPLE_APP_ID>`__"
@@ -66,59 +64,55 @@ msgstr ""
 
 #: ../../source/about-adeept/app.rst:34
 msgid "Which kits use the app"
-msgstr ""
+msgstr "哪些套件用到 APP"
 
 #: ../../source/about-adeept/app.rst:43
 msgid "Kit family"
-msgstr ""
+msgstr "套件类型"
 
 #: ../../source/about-adeept/app.rst:44
 msgid "Control from the phone"
-msgstr ""
+msgstr "手机控制"
 
 #: ../../source/about-adeept/app.rst:45
 msgid "Raspberry Pi robots (``ADR…``)"
-msgstr ""
+msgstr "树莓派机器人（``ADR…``）"
 
 #: ../../source/about-adeept/app.rst:46
 msgid "Yes — join the robot's own Wi-Fi hotspot, then open the app"
-msgstr ""
+msgstr "支持——先连上机器人自己的 Wi-Fi 热点，再打开 APP"
 
 #: ../../source/about-adeept/app.rst:47
 msgid "ESP32 robots"
-msgstr ""
+msgstr "ESP32 机器人"
 
 #: ../../source/about-adeept/app.rst:48
 msgid "Yes"
-msgstr ""
+msgstr "支持"
 
 #: ../../source/about-adeept/app.rst:49
 msgid "Arduino kits (``ADA…``)"
-msgstr ""
+msgstr "Arduino 套件（``ADA…``）"
 
 #: ../../source/about-adeept/app.rst:50
 msgid "No — these are programmed over USB from the Arduino IDE"
-msgstr ""
+msgstr "不支持——这类套件通过 USB 用 Arduino IDE 编程"
 
 #: ../../source/about-adeept/app.rst:53
 msgid "If the app cannot find the robot"
-msgstr ""
+msgstr "APP 找不到机器人怎么办"
 
 #: ../../source/about-adeept/app.rst:55
-msgid ""
-"Make sure the phone is joined to the **robot's own Wi-Fi hotspot**, not "
-"to your home network."
-msgstr ""
+msgid "Make sure the phone is joined to the **robot's own Wi-Fi hotspot**, not to your home network."
+msgstr "确认手机连的是 **机器人自己的 Wi-Fi 热点**，而不是家里的网络。"
 
 #: ../../source/about-adeept/app.rst:57
-msgid ""
-"Give the robot a few seconds after power-on: the hotspot only appears "
-"once its service has started."
-msgstr ""
+msgid "Give the robot a few seconds after power-on: the hotspot only appears once its service has started."
+msgstr "开机后稍等几秒：热点要等服务启动后才会出现。"
 
 #: ../../source/about-adeept/app.rst:59
 msgid ""
-"If the connection still fails, take a photo of the app screen and send it"
-" to support@adeept.com with the SKU of your kit."
-msgstr ""
+"If the connection still fails, take a photo of the app screen and send it to support@adeept.com with the SKU of your "
+"kit."
+msgstr "如果仍然连不上，把 APP 界面拍照，连同套件 SKU 一起发到 support@adeept.com。"
 

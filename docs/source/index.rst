@@ -26,14 +26,6 @@ Click on the link below to obtain your product tutorial.
    | Please contact us via: support@adeept.com
    | We are responsible for our products.
 
-.. tip::
-   * :red:`製品品質の問題`
-   * :red:`テクニカルサポート`
-   * :red:`その他の質問 / サポート`
-
-   | お問い合わせは support@adeept.com までお願いします。
-   | 当社は自社製品に対して責任を負います。
-
 .. toctree::
    :maxdepth: 1
    :titlesonly:

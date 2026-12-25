@@ -9,23 +9,23 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Adeept Docs v1.0.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-24 16:52+0800\n"
+"POT-Creation-Date: 2026-12-25 09:53+0800\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: ru\n"
 "Language-Team: ru <LL@li.org>\n"
-"Plural-Forms: nplurals=3; plural=n % 10 == 1 && n % 100 != 11 ? 0 : n % 10 >= 2 && n % "
-"10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? 1 : 2;\n"
+"Plural-Forms: nplurals=3; plural=n % 10 == 1 && n % 100 != 11 ? 0 : n % "
+"10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? 1 : 2;\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.19.0\n"
 
-#: ../../source/index.rst:37
+#: ../../source/index.rst:29
 msgid "Products"
 msgstr "Продукты"
 
-#: ../../source/index.rst:46
+#: ../../source/index.rst:38
 msgid "About Adeept"
 msgstr "О компании Adeept"
 
@@ -54,7 +54,9 @@ msgid "Click on the link below to obtain your product tutorial."
 msgstr "Нажмите ссылку ниже, чтобы получить руководство для вашего продукта."
 
 #: ../../source/index.rst:17
-msgid ":ref:`Select by SKU (the ADR / ADA No. on the product box) <products_by_sku>`"
+msgid ""
+":ref:`Select by SKU (the ADR / ADA No. on the product box) "
+"<products_by_sku>`"
 msgstr ":ref:`Выбрать по SKU (номер ADR / ADA на упаковке) <products_by_sku>`"
 
 #: ../../source/index.rst:19
@@ -80,24 +82,4 @@ msgstr "Свяжитесь с нами: support@adeept.com"
 #: ../../source/index.rst:27
 msgid "We are responsible for our products."
 msgstr "Мы отвечаем за свою продукцию."
-
-#: ../../source/index.rst:30
-msgid ":red:`製品品質の問題`"
-msgstr ""
-
-#: ../../source/index.rst:31
-msgid ":red:`テクニカルサポート`"
-msgstr ""
-
-#: ../../source/index.rst:32
-msgid ":red:`その他の質問 / サポート`"
-msgstr ""
-
-#: ../../source/index.rst:34
-msgid "お問い合わせは support@adeept.com までお願いします。"
-msgstr ""
-
-#: ../../source/index.rst:35
-msgid "当社は自社製品に対して責任を負います。"
-msgstr ""
 

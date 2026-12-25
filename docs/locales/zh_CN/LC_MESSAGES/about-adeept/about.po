@@ -22,58 +22,53 @@ msgstr ""
 
 #: ../../source/about-adeept/about.rst:3
 msgid "About Adeept"
-msgstr ""
+msgstr "关于 Adeept"
 
 #: ../../source/about-adeept/about.rst:5
 msgid ""
-"Adeept designs and manufactures open-source learning kits and robotics "
-"kits for Raspberry Pi, Arduino and single-board computers."
-msgstr ""
+"Adeept designs and manufactures open-source learning kits and robotics kits for Raspberry Pi, Arduino and single-"
+"board computers."
+msgstr "Adeept 设计并制造面向树莓派、Arduino 与各类单板计算机的开源学习套件和机器人套件。"
 
 #: ../../source/about-adeept/about.rst:9
 msgid "What we publish here"
-msgstr ""
+msgstr "我们在这里发布什么"
 
 #: ../../source/about-adeept/about.rst:11
-msgid ""
-"A tutorial project for every kit, each versioned on its own "
-"(``/projects/<sku>/``)"
-msgstr ""
+msgid "A tutorial project for every kit, each versioned on its own (``/projects/<sku>/``)"
+msgstr "每个套件一个教程项目，各自独立版本（``/projects/<sku>/``）"
 
 #: ../../source/about-adeept/about.rst:13
 msgid "The download package for every kit (code, PDF tutorial, datasheets, tools)"
-msgstr ""
+msgstr "每个套件的下载包（代码、PDF 教程、数据手册、工具）"
 
 #: ../../source/about-adeept/about.rst:14
 msgid "A single index so a customer holding only the box can reach the right page"
-msgstr ""
+msgstr "一份统一的索引，让只拿着包装盒的客户也能找到对应页面"
 
 #: ../../source/about-adeept/about.rst:17
 msgid "How the documentation is organised"
-msgstr ""
+msgstr "文档是如何组织的"
 
 #: ../../source/about-adeept/about.rst:19
 msgid ""
-"This site is the top-level project. It holds the navigation, the SKU "
-"index and the support pages only. Every product tutorial is a **separate "
-"documentation project**, published independently — updating one kit never"
-" touches another."
-msgstr ""
+"This site is the top-level project. It holds the navigation, the SKU index and the support pages only. Every product "
+"tutorial is a **separate documentation project**, published independently — updating one kit never touches another."
+msgstr "本站是顶层项目，只放导航、SKU 索引与支持页面。每个产品教程都是 **独立的文档项目**，单独发布——更新一个套件永远不会影响到另一个。"
 
 #: ../../source/about-adeept/about.rst:23
 msgid ""
-"Adding a kit means: publish its tutorial project, then add one row to "
-":ref:`products_by_sku` and one row to the matching series page."
-msgstr ""
+"Adding a kit means: publish its tutorial project, then add one row to :ref:`products_by_sku` and one row to the "
+"matching series page."
+msgstr "新增一个套件的做法：发布它的教程项目，然后在 :ref:`products_by_sku` 中加一行，并在对应系列页面加一行。"
 
 #: ../../source/about-adeept/about.rst:27
 msgid "License and reuse"
-msgstr ""
+msgstr "许可与复用"
 
 #: ../../source/about-adeept/about.rst:29
 msgid ""
-"Tutorial text and example code are released for use with the kit they "
-"belong to. Redistribution of the full package requires written "
-"permission."
-msgstr ""
+"Tutorial text and example code are released for use with the kit they belong to. Redistribution of the full package "
+"requires written permission."
+msgstr "教程正文与示例代码允许在其所属套件范围内使用。整包再分发需获得书面许可。"
 
