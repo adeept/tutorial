@@ -99,8 +99,14 @@ def require_env() -> None:
 
 # ------------------------------------------------------------------ sphinx side
 
-def extract() -> None:
-    """.pot for every page, a .po mirror for Crowdin, refresh locales/<lang>."""
+def extract(sources_only: bool = False) -> None:
+    """.pot for every page, a .po mirror for Crowdin, refresh locales/<lang>.
+
+    `sources_only` stops after the mirror. That is what `pull` needs in CI: the
+    CLI maps every downloaded file onto a local source file, so the mirror must
+    exist even when we are only fetching translations — but the catalogues
+    themselves must not be touched before the download overwrites them.
+    """
     run([sys.executable, '-m', 'sphinx', '-q', '-b', 'gettext',
          str(DOCS / 'source'), str(POT_DIR)])
 
@@ -114,6 +120,9 @@ def extract() -> None:
         count += 1
     say(f'mirrored {count} .pot -> {SRC_DIR.relative_to(REPO).as_posix()}')
 
+    if sources_only:
+        return
+
     cmd = [sys.executable, '-m', 'sphinx_intl', 'update',
            '-p', str(POT_DIR), '-d', str(DOCS / 'locales')]
     for lang in LANGS:
@@ -123,13 +132,14 @@ def extract() -> None:
 
 # ------------------------------------------------------------------- commands
 
-def cmd_extract(_args) -> None:
+def cmd_extract(args) -> None:
     """Only the Sphinx half: .po catalogues refreshed and mirrored for Crowdin.
 
     Kept separate so CI can generate docs/build/i18n-source and let the
     crowdin/github-action do the upload (the CLI is not installed there).
+    `--sources-only` skips the catalogue refresh, which is what `pull` needs.
     """
-    extract()
+    extract(sources_only=getattr(args, 'sources_only', False))
 
 
 def cmd_push(args) -> None:
@@ -142,11 +152,18 @@ def cmd_push(args) -> None:
 
 def cmd_pull(args) -> None:
     require_env()
-    # Only one of the two skip flags is allowed (the CLI rejects both), and
-    # skipping untranslated *strings* is the useful one: without it Crowdin
-    # fills untranslated entries with the English source, so fr/de/ru would
-    # look 100% translated and freeze stale English in the catalogues.
+    # 1. The CLI places each downloaded file next to its local source, so the
+    #    docs/build/i18n-source mirror has to exist first.
+    extract(sources_only=True)
+    # 2. Only one of the two skip flags is allowed (the CLI rejects both), and
+    #    skipping untranslated *strings* is the useful one: without it Crowdin
+    #    fills untranslated entries with the English source, so fr/de/ru would
+    #    look 100% translated and freeze stale English in the catalogues.
     run([crowdin_bin(), 'download', '--skip-untranslated-strings'])
+    # 3. Downloaded files only carry translated entries. Re-merging the .pot
+    #    puts the untranslated ones back as empty msgstr, so every pull does not
+    #    delete them and every push does not have to re-add them.
+    extract()
     if not args.no_build:
         run([sys.executable, str(DOCS / 'build_all.py')])
 
@@ -200,8 +217,10 @@ def main() -> None:
         description='Crowdin round trip for docs/locales/*.po')
     sub = parser.add_subparsers(dest='cmd', required=True)
 
-    sub.add_parser('extract', help='refresh .po catalogues and mirror them for Crowdin'
-                   ).set_defaults(func=cmd_extract)
+    p_ex = sub.add_parser('extract', help='refresh .po catalogues and mirror them for Crowdin')
+    p_ex.add_argument('--sources-only', action='store_true',
+                      help='only build the .pot files and the mirror, leave locales/ untouched')
+    p_ex.set_defaults(func=cmd_extract)
 
     p_push = sub.add_parser('push', help='upload source strings (and optionally translations)')
     p_push.add_argument('--with-translations', action='store_true',
